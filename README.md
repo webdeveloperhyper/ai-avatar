@@ -1,4 +1,7 @@
 # AI Avatar
+<div align="center">
+  <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/top.png" alt="AI Avatar" width="440" height="280">
+</div>
 
 ([日本語の説明は下部をご覧ください / Japanese version below](#ai-avatar日本語))
 
@@ -7,9 +10,10 @@ AI Avatar is a free app where your VRoid (VRM) avatar cheers you with all its mi
 **Jump to:** [✨ Features](#features) · [📖 Details](#getting-started) · [🗺️ Roadmap](#roadmap)
 
 Click for the YouTube demo ↓
-[![AI Avatar v9 Demo](https://img.youtube.com/vi/WOBhUQAm3HM/maxresdefault.jpg)](https://www.youtube.com/shorts/WOBhUQAm3HM)
 
-🎉 Thank you for 300+ installs on VS Code!  
+<a href="https://www.youtube.com/shorts/WOBhUQAm3HM"><img src="https://img.youtube.com/vi/WOBhUQAm3HM/maxresdefault.jpg" alt="AI Avatar v9 Demo" width="440" height="248"></a>
+
+🎉 Thank you for 400+ installs on VS Code!  
 🛒 **[Download from VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=web-developer-hyper.ai-avatar)**
 
 🛒 **[Download from Chrome Web Store](https://chromewebstore.google.com/detail/ai-avatar/afmcfaeaaojalninahhhjnonhmlmiidi)**
@@ -25,13 +29,14 @@ Click for the YouTube demo ↓
 - **v16,v17** → [😸Catbot Integration, AI Office, Cat Mode (AI Avatar v17: VS Code and Chrome Extension)](https://dev.to/webdeveloperhyper/catbot-integration-ai-office-cat-mode-ai-avatar-v17-vs-code-and-chrome-extension-2f26)
 - **v18,v19,v20** → [AI Avatar v20, Cursor Avatar, Notification Avatar (Voxel Avatar)🧊](https://dev.to/webdeveloperhyper/ai-avatar-v20-cursor-avatar-notification-avatar-voxel-avatar-4dd2)
 - **v21,v22,v23,v24,v25** → [AI Avatar v25 (Avatar Run, Voxel Avatar, Muscle Brain)💪](https://dev.to/webdeveloperhyper/ai-avatar-v25-avatar-run-voxel-avatar-muscle-brain-5gi3)
-- **v26,v27** → coming soon!
+- **v26,v27,v28** → [AI Avatar v28 (Security Support, Voxel Avatar)🛡️](https://dev.to/webdeveloperhyper/ai-avatar-v28-security-support-voxel-avatar-2i5i)
+- **v29** → coming soon!
 
 ---
 
 ## Features
 
-<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/main.png" width="50%">
+<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/main.png" width="140" height="280">
 
 - 🎭 **Live reactions** — character automatically reacts when you send a message to AI
 - 🔀 **[Watcher switching](#watcher-vs-code-only-v2)** *(VS Code only)* — switch between watching Claude Code or GitHub Copilot *(v2)*
@@ -65,22 +70,15 @@ Click for the YouTube demo ↓
 - 🐾 **[Catbot avatar](#catbot-v17)** — the AI catbot collaborator appears as a live 3D VRM avatar in the panel *(v17)*
 - 🌀 **[Kaleidoscope Effect](#kaleidoscope-effect-v18)** — animated kaleidoscope background with live tuning controls (sides, speed, color, warmth, symmetry, zoom) *(v18)*
 - 🗣️ **[Piper TTS](#piper-tts-v18)** *(VS Code only)* — EN local TTS via an automatically-downloaded native binary, no Python required and faster than Kokoro *(v18)*
-- 🧊 **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26)** — Minecraft-like mini-game where your avatar walks, terraforms terrain, and plants flowers *(v19)*
-- 🌻 **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26)** update — Sunflower and Tulip flowers, butterflies that visit and land on flowers, rain with a rainbow, and speech bubbles for manual play *(v20)*
-- 🛤️ **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26)** update — build and ride a rail through the garden, cats that wander around, and coin trees that grow and drop coins *(v21)*
-- 🐝 **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26)** update — bees, dogs, and birds that fly, land, and roam the garden alongside the butterflies and cats *(v22)*
-- 🍃 **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26)** update — flowers and coin trees sway in the breeze, cats stretch, dogs sniff and wag their tails, and bees linger on flowers *(v22)*
-- 🌼 **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26)** update — flower clusters, placement previews, 20-step Undo, a golden pulse on changed blocks, and smarter Auto gardening *(v22)*
+- 🧊 **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26)** — Minecraft-like mini-game where your avatar walks, terraforms terrain, plants flowers, and place animals *(v19)* *(v20)* *(v21)* *(v22)* *(v23)* *(v26)*
 - 🤖 **[Codex Support](#codex-support-v22)** *(VS Code only)* — avatar also reacts to Codex CLI and Codex VS Code extension activity alongside Claude Code *(v22)*
 - ❤️ **[Jev Reactions](#jev-reactions-v23)** *(VS Code only)* — sentiment-based avatar reactions with 3D hearts, broken hearts, stars, fire and tears *(v23)*
 - 📊 **[Dev Log](#dev-log-v23)** *(VS Code only)* — request categories and daily, weekly and all-time history for Claude and Codex *(v23)*
-- ☁️ **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26)** update — hamsters, mushrooms, drifting clouds and sky gradients *(v23)*
 - 🧠 **[Muscle Brain](#muscle-brain-v24-v25)** — ultimate working memory training game that stimulates your brain *(v24)*
 - 🧠 **[Muscle Brain 3D](#muscle-brain-v24-v25)** — spatial memory training with numbers and blocks *(v25)*
-- 🎱 **[Avatar Run](#avatar-run-v25)** — tilt and rotate a clear 3D sphere to roll a marble along the winding track inside *(v25)*
-- ❄️ **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26)** update — adds winter with falling snow and a snowy garden *(v26)*
-- 🛡️ **[AI Avatar Security](#ai-avatar-security-v27-v28)** — dependency and secret checks, AI review and fix prompts, and avatar reactions. *(v27)*
-- 📰 **[Security News](#ai-avatar-security-v27-v28)** — view English article titles from CIS and NCSC, with links to the original articles. *(v28)*
+- 🎱 **[Avatar Run](#avatar-run-v25-v29)** — tilt and rotate a clear 3D sphere to roll a marble along the winding track inside *(v25)*
+- 🛡️ **[AI Avatar Security](#ai-avatar-security-v27-v28)** — dependency and secret checks, AI review and fix prompts, security news, and avatar reactions. *(v27)* *(v28)*
+- ❄️ **[Avatar Run Snow mode](#avatar-run-v25-v29)** — play inside a snow globe with gently falling white snowflakes. *(v29)*
 
 ---
 
@@ -112,14 +110,14 @@ v6 adds new sample characters — three girls and two boys — plus cute, cool, 
 
 **Joyful Colors** is a group that is gathered with a mission to cheer developers and other people up and make them feel happy. They will cheer you up 24/7 through VS Code extension and Chrome (Edge) extension. Let's take a look at the superhero characters!
 
-<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/sweet-purple.png" width="10%">
+<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/sweet-purple.png" width="57" height="140">
 
 ↑ **Sweet Purple** (Creater: Blue)
 Bright and cheerful.
 Wants to be a famous pop star and eat yummy things.
 Makes cute poses.
 
-<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink.png" width="10%">
+<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink.png" width="62" height="140">
 
 ↑ **Candy Pink** (Creater: Hyper)
 Another face of the sample avatar (Ninja Girl).
@@ -127,14 +125,14 @@ kind and considerate.
 Good at making fake smiles.
 Makes cute poses.
 
-<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/maximum-blue.png" width="10%">
+<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/maximum-blue.png" width="66" height="140">
 
 ↑ **Maximum Blue** (Creater: Blue)
 Active and full of energy.
 Girls fall in love when their eyes meet his.
 Makes cool poses.
 
-<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/hyper-yellow.png" width="10%">
+<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/hyper-yellow.png" width="66" height="140">
  
 ↑ **Hyper Yellow** (Creater: Blue)
 Always trying to make a cool app, but always ends up making a silly app.
@@ -143,7 +141,7 @@ Makes silly poses.
 
 | v2 | v3 | v4 | v5 | v6 | v7 | v8 cat |
 |---|---|---|---|---|---|---| 
-| <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v2.png" width="40px"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v3.png" width="45px"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v4.png" width="40px"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v5.png" width="40px"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v6.png" width="40px"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v7.png" width="40px"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v8-cat.png" width="40px"> |
+| <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v2.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v3.png" width="62" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v4.png" width="57" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v5.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v6.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v7.png" width="54" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v8-cat.png" width="61" height="140"> |
 
 **Candy Pink** ↑
 
@@ -181,7 +179,8 @@ The pack includes 7 animations: Show full body, Greeting, Peace sign, Shoot, Spi
 ## Animation Editor *(v4+)*
 
 Click for the YouTube demo ↓
-[![Animation Editor](https://img.youtube.com/vi/igydSW2kMAI/maxresdefault.jpg)](https://www.youtube.com/watch?v=igydSW2kMAI)
+
+<a href="https://www.youtube.com/watch?v=igydSW2kMAI"><img src="https://img.youtube.com/vi/igydSW2kMAI/maxresdefault.jpg" alt="Animation Editor" width="440" height="248"></a>
 
 Click **Edit Animation** to open the animation editor as a full VS Code tab:
 
@@ -224,7 +223,7 @@ Click **Edit Animation** to open the animation editor as a full VS Code tab:
 
 A chat input is always visible at the bottom of the panel. Type a message and press **→** to send. The avatar animates and shows the reply as a wide speech bubble.
 
-<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/ai-chat.png" width="50%">
+<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/ai-chat.png" width="150" height="280">
 
 Click the **⚙** button next to the input to open chat history, provider settings, and system prompt.
 
@@ -362,7 +361,8 @@ Available on VS Code and Chrome.
 ## Millionaire Mode *(v12)*
 
 Click for the YouTube demo ↓
-[![AI Avatar v12 Demo](https://img.youtube.com/vi/ACcrC_mWx_U/maxresdefault.jpg)](https://www.youtube.com/shorts/ACcrC_mWx_U)
+
+<a href="https://www.youtube.com/shorts/ACcrC_mWx_U"><img src="https://img.youtube.com/vi/ACcrC_mWx_U/maxresdefault.jpg" alt="AI Avatar v12 Demo" width="440" height="248"></a>
 
 Select a mode with the **Millionaire** radio buttons in the toolbar:
 
@@ -381,7 +381,8 @@ When Millionaire mode is active, a **🪙 coin counter** appears in the top bar 
 ## Roller Coaster Mode *(v14)*
 
 Click for the YouTube demo ↓
-[![AI Avatar v14 Demo](https://img.youtube.com/vi/iyecc2jEQcY/maxresdefault.jpg)](https://www.youtube.com/shorts/iyecc2jEQcY)
+
+<a href="https://www.youtube.com/shorts/iyecc2jEQcY"><img src="https://img.youtube.com/vi/iyecc2jEQcY/maxresdefault.jpg" alt="AI Avatar v14 Demo" width="440" height="248"></a>
 
 Select a theme with the **Roller Coaster** radio buttons in the toolbar:
 
@@ -401,7 +402,8 @@ The avatar stands on a skateboard-shaped cart and rides the full looping track. 
 *Effects designed by [@RutenVeil](https://x.com/RutenVeil).*
 
 Click for the YouTube demo ↓
-[![AI Avatar v15 Demo](https://img.youtube.com/vi/oe025rprCqM/maxresdefault.jpg)](https://www.youtube.com/shorts/oe025rprCqM)
+
+<a href="https://www.youtube.com/shorts/oe025rprCqM"><img src="https://img.youtube.com/vi/oe025rprCqM/maxresdefault.jpg" alt="AI Avatar v15 Demo" width="440" height="248"></a>
 
 **Loading effect** plays automatically when the avatar first loads — a hologram scan line sweeps from top to bottom, carving the avatar out of the darkness against an SF space background.
 
@@ -422,7 +424,8 @@ The **Effect** button in the toolbar toggles all background effects on/off. Effe
 ## Cat Mode *(v16)*
 
 Click for the YouTube demo ↓
-[![AI Avatar Cat Mode Demo](https://img.youtube.com/vi/2KteUU287zA/maxresdefault.jpg)](https://youtube.com/shorts/2KteUU287zA)
+
+<a href="https://youtube.com/shorts/2KteUU287zA"><img src="https://img.youtube.com/vi/2KteUU287zA/maxresdefault.jpg" alt="AI Avatar Cat Mode Demo" width="440" height="248"></a>
 
 Click the **Cat Mode** button in the toolbar to toggle cat mode on/off.
 
@@ -435,7 +438,8 @@ When Cat Mode is on, all speech bubble messages get a cat flavor — English mes
 ## AI Office Mode *(v17)*
 
 Click for the YouTube demo ↓
-[![AI Avatar AI Office Mode Demo](https://img.youtube.com/vi/tjyLC4YIhXE/mqdefault.jpg)](https://youtube.com/shorts/tjyLC4YIhXE)
+
+<a href="https://youtube.com/shorts/tjyLC4YIhXE"><img src="https://img.youtube.com/vi/tjyLC4YIhXE/mqdefault.jpg" alt="AI Avatar AI Office Mode Demo" width="440" height="248"></a>
 
 Two 3D avatars — **Boss** and **Sub** — appear in the panel and patrol back and forth. They stop, face each other, and exchange speech bubbles with TTS. On each AI reaction, Boss calls Sub over for a status report.
 
@@ -468,7 +472,8 @@ Two 3D avatars — **Boss** and **Sub** — appear in the panel and patrol back 
 ## Kaleidoscope Effect *(v18)*
 
 Click for the YouTube demo ↓
-[![AI Avatar Kaleidoscope Mode Demo](https://img.youtube.com/vi/KBcl5JZrwcQ/maxresdefault.jpg)](https://youtube.com/shorts/KBcl5JZrwcQ)
+
+<a href="https://youtube.com/shorts/KBcl5JZrwcQ"><img src="https://img.youtube.com/vi/KBcl5JZrwcQ/maxresdefault.jpg" alt="AI Avatar Kaleidoscope Mode Demo" width="440" height="248"></a>
 
 Click the **Kaleidoscope** toolbar button to replace the background with an animated, live-tunable kaleidoscope shader rendered behind the avatar.
 
@@ -508,19 +513,24 @@ Piper picks a voice automatically based on the current **Gender** setting, and u
 ## Voxel Avatar *(v19)* *(v20)* *(v21)* *(v22)* *(v23)* *(v26)*
 
 Click for the YouTube demo v26↓
-[![AI Avatar Voxel Avatar Mode v26 Demo](https://img.youtube.com/vi/91f_F8jbG-c/maxresdefault.jpg)](https://youtube.com/shorts/91f_F8jbG-c)
+
+<a href="https://youtube.com/shorts/91f_F8jbG-c"><img src="https://img.youtube.com/vi/91f_F8jbG-c/maxresdefault.jpg" alt="AI Avatar Voxel Avatar Mode v26 Demo" width="440" height="248"></a>
 
 v22↓
-[![AI Avatar Voxel Avatar Mode v22 Demo](https://img.youtube.com/vi/Hm1q03RXCwg/maxresdefault.jpg)](https://youtube.com/shorts/Hm1q03RXCwg)
+
+<a href="https://youtube.com/shorts/Hm1q03RXCwg"><img src="https://img.youtube.com/vi/Hm1q03RXCwg/maxresdefault.jpg" alt="AI Avatar Voxel Avatar Mode v22 Demo" width="440" height="248"></a>
 
 v21↓
-[![AI Avatar Voxel Avatar Mode v21 Demo](https://img.youtube.com/vi/iRlw3OASnWI/maxresdefault.jpg)](https://youtube.com/shorts/iRlw3OASnWI)
+
+<a href="https://youtube.com/shorts/iRlw3OASnWI"><img src="https://img.youtube.com/vi/iRlw3OASnWI/maxresdefault.jpg" alt="AI Avatar Voxel Avatar Mode v21 Demo" width="440" height="248"></a>
 
 v20↓
-[![AI Avatar Voxel Avatar Mode v20 Demo](https://img.youtube.com/vi/8LUaYPmRIYk/maxresdefault.jpg)](https://youtube.com/shorts/8LUaYPmRIYk)
+
+<a href="https://youtube.com/shorts/8LUaYPmRIYk"><img src="https://img.youtube.com/vi/8LUaYPmRIYk/maxresdefault.jpg" alt="AI Avatar Voxel Avatar Mode v20 Demo" width="440" height="248"></a>
 
 v19 ↓
-[![AI Avatar Voxel Avatar Mode v19 Demo](https://img.youtube.com/vi/RnIMtYAWeVQ/maxresdefault.jpg)](https://youtube.com/shorts/RnIMtYAWeVQ)
+
+<a href="https://youtube.com/shorts/RnIMtYAWeVQ"><img src="https://img.youtube.com/vi/RnIMtYAWeVQ/maxresdefault.jpg" alt="AI Avatar Voxel Avatar Mode v19 Demo" width="440" height="248"></a>
 
 Click the **Voxel Avatar** toolbar button to switch the panel into a minimal Minecraft-like mini-game — your avatar walks around a small block world, terraforms terrain, and plants flowers.
 
@@ -599,7 +609,8 @@ Things that happen on their own, without a button.
 ## Jev Reactions *(v23)*
 
 Click for the YouTube demo↓
-[![AI Avatar Voxel Avatar Mode v23 Demo](https://img.youtube.com/vi/5gn6hlxRUWY/maxresdefault.jpg)](https://youtube.com/shorts/5gn6hlxRUWY)
+
+<a href="https://youtube.com/shorts/5gn6hlxRUWY"><img src="https://img.youtube.com/vi/5gn6hlxRUWY/maxresdefault.jpg" alt="AI Avatar Voxel Avatar Mode v23 Demo" width="440" height="248"></a>
 
 Uses Jev to check the sentiment of your new Claude/Codex requests and trigger avatar reactions. VS Code only.
 
@@ -663,7 +674,8 @@ Remember the starting sequence for two seconds, then shift it and add the new ch
 ### 3D *(v25)*
 
 Click for the YouTube demo ↓
-[![AI Avatar v25 Demo 1](https://img.youtube.com/vi/Fmc6esopt4k/maxresdefault.jpg)](https://www.youtube.com/watch?v=Fmc6esopt4k)
+
+<a href="https://www.youtube.com/watch?v=Fmc6esopt4k"><img src="https://img.youtube.com/vi/Fmc6esopt4k/maxresdefault.jpg" alt="AI Avatar v25 Demo 1" width="440" height="248"></a>
 
 Choose **3D** below the title to train with numbers or blocks in the same Muscle Brain tab. Language and sound are shared with 2D; other settings, score histories, and daily streaks remain separate. *(v25)*
 
@@ -689,28 +701,33 @@ Choose **3D** below the title to train with numbers or blocks in the same Muscle
 - **3D view** — Drag to look around. Axes follow Blender: **+X right, +Y back, +Z up**. *(v25)*
 - **Feedback and progress** — Each correct answer earns one point and advances after one second. New records spin Mr. Brain and randomly show gold confetti or brain emojis; other correct answers show colorful confetti. Mistakes remain visible until Back: blocks show correct positions in green and incorrect selections in red, while Num shows the correct digits. Best scores, medals, and daily streak milestones track progress. *(v25)*
 
-## Avatar Run *(v25)*
+## Avatar Run *(v25)* *(v29)*
 
-Click for the YouTube demo ↓
-[![AI Avatar v25 Demo 2](https://img.youtube.com/vi/XFJPhHryzYg/maxresdefault.jpg)](https://www.youtube.com/watch?v=XFJPhHryzYg)
+Click for the YouTube demo v29↓
+
+<a href="https://www.youtube.com/watch?v=pos9qaynfuY"><img src="https://img.youtube.com/vi/pos9qaynfuY/maxresdefault.jpg" alt="AI Avatar v29 Demo" width="440" height="248"></a>
+
+v25↓
+
+<a href="https://www.youtube.com/watch?v=XFJPhHryzYg"><img src="https://img.youtube.com/vi/XFJPhHryzYg/maxresdefault.jpg" alt="AI Avatar v25 Demo 2" width="440" height="248"></a>
 
 Avatar Run is a 3D tilt-controlled track game. It starts with your mini avatar; switch Avatar off to play as a marble. A long, winding track sits inside a clear sphere — tilt and rotate the whole sphere to guide your avatar or marble from Start to Goal without falling off. Every track is generated fresh, and the sphere shows through so you can always see where the track goes next.
 
 Open **Settings → Avatar Run** to play in a separate VS Code editor tab or Chrome browser tab.
 
-| Control | What it does |
-|---|---|
-| **Drag / WASD / ↑ ↓ ← →** | Tilt the sphere |
-| **Q / E** | Rotate the sphere counterclockwise / clockwise |
-| **Scroll** | Zoom in and out |
-| **Start rolling** | Start the game |
-| **Pause / Resume** | Pause or resume the game (also **Esc**) |
-| **Restart** | Replay the same track from Start |
-| **New Track** | Generate a new track |
-| **Reset Zoom** | Return the camera to the default zoom |
-| **Mode: Normal / Rainbow** | Switch appearance without resetting your run; opens in Rainbow every time |
-| **Avatar: Off / On** | Switch between a marble and your selected mini avatar; Avatar starts On. The mini avatar uses the same tilt controls and ball physics, with skirt/hair spring motion disabled |
-| **Counters** | ⏱️ Time · 💥 Falls · 🚩 Checkpoint · 📈 Track progress |
+| Control | What it does | Ver |
+|---|---|---|
+| **Drag / WASD / ↑ ↓ ← →** | Tilt the sphere | v25 |
+| **Q / E** | Rotate the sphere counterclockwise / clockwise | v25 |
+| **Scroll** | Zoom in and out | v25 |
+| **Start rolling** | Start the game | v25 |
+| **Pause / Resume** | Pause or resume the game (also **Esc**) | v25 |
+| **Restart** | Replay the same track from Start | v25 |
+| **New Track** | Generate a new track | v25 |
+| **Reset Zoom** | Return the camera to the default zoom | v25 |
+| **Mode: Normal / Rainbow / Snow** | Switch appearance without resetting your run; opens in Rainbow every time | v25 / v29 |
+| **Avatar: Off / On** | Switch between a marble and your selected mini avatar; Avatar starts On. The mini avatar uses the same tilt controls and ball physics, with skirt/hair spring motion disabled | v25 |
+| **Counters** | ⏱️ Time · 💥 Falls · 🚩 Checkpoint · 📈 Track progress | v25 |
 
 **Developer previews:** `MARBLE_DEV` in `src/shared/devFlags.ts` shows **Test A / Test B** while enabled. Each button cycles through five different trap previews and places the marble just before the selected trap. Press **Start rolling** to try it; **New Track** returns to a random course. Disable the flag and rebuild to hide these controls.
 
@@ -722,16 +739,18 @@ The game includes:
 - **Checkpoints** — five checkpoints save your progress; fall off and the marble returns to the last one you reached, level and safe *(v25)*
 - **Feedback** — Start, fall, retry, and Goal messages appear above the sphere. A pulsing glow marks the marble at Start and after retries; reached checkpoint stripes match the track color.
 - **Goal celebration** — the remaining rainbow spheres pop in a quick red-to-purple wave, with larger shaded bubbles that drift and fade over three seconds.
-- **Normal / Rainbow** — Normal has a white background and yellow track. Rainbow has a black background, a smooth red-to-purple track, and randomly scattered floating spheres of different sizes that burst when touched. Restart or New Track restores the spheres; they do not affect the marble's motion.
+- **Normal / Rainbow** — Normal has a white background and yellow track. Rainbow has a black background, a smooth red-to-purple track, and randomly scattered floating spheres of different sizes that burst when touched. Restart or New Track restores the spheres; they do not affect the marble's motion. *(v25)*
+- **Snow** — an icy blue track with bright white snowflakes that fall continuously and swirl when you drag. Snow does not affect gameplay. *(v29)*
 - **Marble visibility** — track sections covering the marble become see-through. You can pass either side of the center-hole platform; falling into the hole returns you to your checkpoint *(v25)*
 - **XYZ guide** — a Blender-style axis guide shows which way is up, with gravity pulling toward −Z *(v25)*
 
 ## AI Avatar Security *(v27)* *(v28)*
 
 Click for the YouTube demo↓
-[![AI Avatar Security v28 Demo](https://img.youtube.com/vi/T6rMH6Q3OcY/maxresdefault.jpg)](https://youtube.com/shorts/T6rMH6Q3OcY)
 
-[![AI Avatar Security v27 Demo](https://img.youtube.com/vi/I2uPQeGdz14/maxresdefault.jpg)](https://youtube.com/shorts/I2uPQeGdz14)
+<a href="https://youtube.com/shorts/T6rMH6Q3OcY"><img src="https://img.youtube.com/vi/T6rMH6Q3OcY/maxresdefault.jpg" alt="AI Avatar Security v28 Demo" width="440" height="248"></a>
+
+<a href="https://youtube.com/shorts/I2uPQeGdz14"><img src="https://img.youtube.com/vi/I2uPQeGdz14/maxresdefault.jpg" alt="AI Avatar Security v27 Demo" width="440" height="248"></a>
 
 > This is an experimental learning feature created by a developer who is not a security expert. Output is for reference only, and accuracy or security is not guaranteed. The author accepts no responsibility for the output or its use. See the full disclaimer below.
 
@@ -798,7 +817,7 @@ Click the **Messages** button to edit the messages shown in the speech bubble wh
 
 Click the **Giant Mode** button to float the avatar as a draggable, resizable overlay over any web page. The avatar reacts to AI activity detected on the page.
 
-![Giant Mode](https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/giant-mode.png)
+<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/giant-mode.png" alt="Giant Mode" width="440" height="210">
 
 ---
 
@@ -824,7 +843,8 @@ One panel goes to the left sidebar, the other to the right — you can choose wh
 ## Cursor Avatar *(v18)*
 
 Click for the YouTube demo ↓
-[![Cursor Avatar v1 Demo](https://img.youtube.com/vi/qMxZJqRQXg8/maxresdefault.jpg)](https://www.youtube.com/watch?v=qMxZJqRQXg8)
+
+<a href="https://www.youtube.com/watch?v=qMxZJqRQXg8"><img src="https://img.youtube.com/vi/qMxZJqRQXg8/maxresdefault.jpg" alt="Cursor Avatar v1 Demo" width="440" height="248"></a>
 
 [Cursor Avatar](https://github.com/webdeveloperhyper/cursor-avatar) is a spin-off desktop app: click anywhere on your screen and your VRM avatar pops up near your cursor to react. It's a separate download, not part of this extension — see its own repo for setup and details.
 
@@ -833,7 +853,8 @@ Click for the YouTube demo ↓
 ## Notification Avatar *(v19)*
 
 Click for the YouTube demo ↓
-[![Notification Avatar v1 Demo](https://img.youtube.com/vi/0SCemZqVo4w/maxresdefault.jpg)](https://www.youtube.com/watch?v=0SCemZqVo4w)
+
+<a href="https://www.youtube.com/watch?v=0SCemZqVo4w"><img src="https://img.youtube.com/vi/0SCemZqVo4w/maxresdefault.jpg" alt="Notification Avatar v1 Demo" width="440" height="248"></a>
 
 [Notification Avatar](https://github.com/webdeveloperhyper/notification-avatar) is a spin-off desktop companion app: your VRM avatar pops up in the corner of your screen and reacts whenever Claude Code or Codex needs your attention or finishes a task — works even when VS Code isn't open, since it reacts to Claude Code/Codex CLI hooks directly. It's a separate download, not part of this extension — see its own repo for setup and details.
 
@@ -854,6 +875,16 @@ Click for the YouTube demo ↓
 [VS Code Privacy Policy](https://github.com/webdeveloperhyper/ai-avatar/blob/main/PRIVACY.md)
 
 ## Roadmap
+
+**v29** ✅
+- ❄️ [Avatar Run Snow mode](#avatar-run-v25-v29) — play inside a snow globe with gently falling white snowflakes.
+- 🎨 Refreshed extension icons, simplified the README, and standardized image and demo thumbnail sizes.
+
+**v30** — Coming soon!
+- 🎉 More fun updates
+
+<details>
+<summary>Click the triangle on the left to view the full version history (v1–v28)</summary>
 
 **v1** ✅
 - VRM character in VS Code sidebar
@@ -1000,7 +1031,7 @@ Click for the YouTube demo ↓
 
 **v25** ✅
 - 🧠 [Muscle Brain 3D](#muscle-brain-v24-v25) — spatial memory training with numbers and blocks
-- 🎱 [Avatar Run](#avatar-run-v25) — tilt and rotate a clear 3D sphere to roll a marble along the winding track inside
+- 🎱 [Avatar Run](#avatar-run-v25-v29) — tilt and rotate a clear 3D sphere to roll a marble along the winding track inside
 
 **v26** ✅
 - ❄️ [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26) update — adds winter with falling snow and a snowy garden
@@ -1013,23 +1044,26 @@ Click for the YouTube demo ↓
 - ✨ [Security Sparkles](#ai-avatar-security-v27-v28) — the avatar shines when a check reports no findings.
 - 📁 [Secret Check Exclusions](#ai-avatar-security-v27-v28) — choose folders to skip when checking for secrets.
 
-**v29** — Coming soon!
-- 🎉 More fun updates
+</details>
 
 [↑ Back to top](#ai-avatar)
 
 ---
 
 # AI Avatar（日本語）
+<div align="center">
+  <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/top.png" alt="AI Avatar" width="440" height="280">
+</div>
 
 AI Avatarは、推し(自分のVRoid(VRM))が、あなたを全力で応援する無料アプリです。🤗 **VS Codeサイドバー**（Claude Code / Codex / GitHub Copilotに反応）または**ブラウザサイドパネル**（ChatGPT / Claudeに反応）に表示されるVRM 3Dキャラクターです。AIなしでもアニメーションや会話を楽しめます。
 
 **セクションへ移動：** [✨ 機能一覧](#機能一覧) · [📖 詳細](#はじめ方) · [🗺️ ロードマップ](#ロードマップ)
 
 Click for the YouTube demo ↓
-[![AI Avatar v9 デモ動画](https://img.youtube.com/vi/WOBhUQAm3HM/maxresdefault.jpg)](https://www.youtube.com/shorts/WOBhUQAm3HM)
 
-🎉 VS Code版300インストール達成！ありがとうございます！  
+<a href="https://www.youtube.com/shorts/WOBhUQAm3HM"><img src="https://img.youtube.com/vi/WOBhUQAm3HM/maxresdefault.jpg" alt="AI Avatar v9 デモ動画" width="440" height="248"></a>
+
+🎉 VS Code版400インストール達成！ありがとうございます！  
 🛒 **[VS Code Marketplaceからダウンロード](https://marketplace.visualstudio.com/items?itemName=web-developer-hyper.ai-avatar)**
 
 🛒 **[Chrome ウェブストアからダウンロード](https://chromewebstore.google.com/detail/ai-avatar/afmcfaeaaojalninahhhjnonhmlmiidi)**
@@ -1045,13 +1079,14 @@ Click for the YouTube demo ↓
 - **v16,v17** → [😸Catbot統合, AI Office, Cat Mode (AI Avatar v17: VS Code and Chrome Extension)](https://dev.to/webdeveloperhyper/catbot-integration-ai-office-cat-mode-ai-avatar-v17-vs-code-and-chrome-extension-2f26)
 - **v18,v19,v20** → [AI Avatar v20, Cursor Avatar, Notification Avatar (Voxel Avatar)🧊](https://dev.to/webdeveloperhyper/ai-avatar-v20-cursor-avatar-notification-avatar-voxel-avatar-4dd2)
 - **v21,v22,v23,v24,v25** → [AI Avatar v25 (Avatar Run, Voxel Avatar, Muscle Brain)💪](https://dev.to/webdeveloperhyper/ai-avatar-v25-avatar-run-voxel-avatar-muscle-brain-5gi3)
-- **v26,v27** → coming soon!
+- **v26,v27,v28** → [AI Avatar v28 (Security Support, Voxel Avatar)🛡️](https://dev.to/webdeveloperhyper/ai-avatar-v28-security-support-voxel-avatar-2i5i)
+- **v29** → coming soon!
 
 ---
 
 ## 機能一覧
 
-<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/main.png" width="50%">
+<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/main.png" width="140" height="280">
 
 - 🎭 **リアクション** — Claude Code / GitHub Copilotが考え中または返答したとき自動でキャラクターが反応
 - 🔀 **[ウォッチャー切り替え](#ウォッチャー-vs-code限定-v2)** *（VS Code限定）* — Claude CodeとGitHub Copilotの監視を切り替え *(v2)*
@@ -1085,22 +1120,15 @@ Click for the YouTube demo ↓
 - 🐾 **[Catbot avatar](#catbot-v17-jp)** — Catbotコラボレーターがパネルにライブ3DのVRMアバターとして登場 *(v17)*
 - 🌀 **[Kaleidoscopeエフェクト](#kaleidoscopeエフェクト-v18)** — サイド・スピード・カラー・暖かさ・対称性・ズームをライブ調整できるアニメーション万華鏡背景 *(v18)*
 - 🗣️ **[Piper TTS](#piper-tts-v18-jp)** *（VS Code限定）* — 自動ダウンロードされるネイティブバイナリによるEN用ローカルTTS、Python不要でKokoroより高速 *(v18)*
-- 🧊 **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-jp)** — アバターが歩き、地形を整地し、花を植えるMinecraft風ミニゲーム *(v19)*
-- 🌻 **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-jp)** アップデート — ヒマワリとチューリップの花、花を訪れて止まるちょうちょ、虹が出る雨、手動操作時の吹き出し *(v20)*
-- 🛤️ **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-jp)** アップデート — 庭にレールを敷いて乗れるように、庭を歩き回るネコ、コインが育って落ちるコインツリーを追加 *(v21)*
-- 🐝 **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-jp)** アップデート — ちょうちょとネコに加えて、飛んで降りて庭を歩き回るハチ・イヌ・トリを追加 *(v22)*
-- 🍃 **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-jp)** アップデート — 花とCoin Treeが風に揺れ、ネコは伸びをし、イヌは匂いを嗅いでしっぽを振り、ハチは花に長く留まるように *(v22)*
-- 🌼 **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-jp)** アップデート — 花のかたまり、設置プレビュー、20手戻れるUndo、変更したブロックが金色に光る演出、賢くなったAuto作業 *(v22)*
+- 🧊 **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-jp)** — アバターが歩き、地形を整地し、花を植え、動物を配置するMinecraft風ミニゲーム *(v19)* *(v20)* *(v21)* *(v22)* *(v23)* *(v26)*
 - 🤖 **[Codex Support](#codex-support-v22-jp)** *（VS Code限定）* — Claude Codeに加えて、Codex CLIとCodex VS Code拡張機能の作業にもアバターが反応 *(v22)*
 - ❤️ **[Jev Reactions](#jev-reactions-v23-jp)** *（VS Code限定）* — 感情に合わせて3Dのハート・割れたハート・星・炎・涙でアバターが反応 *(v23)*
 - 📊 **[Dev Log](#dev-log-v23-jp)** *（VS Code限定）* — ClaudeとCodexへのリクエストをカテゴリ別に記録し、日別・週別・全期間の履歴を表示 *(v23)*
-- ☁️ **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-jp)** アップデート — ハムスター・キノコ・漂う雲・空のグラデーションを追加 *(v23)*
 - 🧠 **[Muscle Brain](#muscle-brain-v24-v25-jp)** — 脳を刺激する究極のワーキングメモリトレーニングゲーム *(v24)*
 - 🧠 **[Muscle Brain 3D](#muscle-brain-v24-v25-jp)** — 数字とブロックで空間記憶をトレーニング *(v25)*
-- 🎱 **[Avatar Run](#avatar-run-v25-jp)** — 透明な3D球体を傾けて回し、中の曲がりくねったコースでビー玉を転がすゲーム *(v25)*
-- ❄️ **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-jp)** アップデート — 雪が降り、庭が雪化粧する冬を追加 *(v26)*
-- 🛡️ **[AI Avatar Security](#ai-avatar-security-v27-v28-jp)** — 依存関係・シークレットの検査、AIレビュー・修正プロンプト、検査結果に応じたアバターリアクション。*(v27)*
-- 📰 **[Securityニュース](#ai-avatar-security-v27-v28-jp)** — CISとNCSCの記事タイトルを英語で表示し、リンクから原文を開けます。*(v28)*
+- 🎱 **[Avatar Run](#avatar-run-v25-v29-jp)** — 透明な3D球体を傾けて回し、中の曲がりくねったコースでビー玉を転がすゲーム *(v25)*
+- 🛡️ **[AI Avatar Security](#ai-avatar-security-v27-v28-jp)** — 依存関係・シークレットの検査、AIレビュー・修正プロンプト、セキュリティニュース、検査結果に応じたアバターリアクション。*(v27)* *(v28)*
+- ❄️ **[Avatar Run Snowモード](#avatar-run-v25-v29-jp)** — 白い雪の結晶が舞うスノードームで遊べます。 *(v29)*
 
 ---
 
@@ -1132,14 +1160,14 @@ v6では新しいサンプルキャラクター（女の子3体・男の子2体�
 
 **Joyful Colors** は、開発者をはじめ多くの人を元気にしてハッピーな気持ちにすることをミッションに集まったグループです。VS Code拡張機能とChrome（Edge）拡張機能を通じて24時間365日あなたを応援します。スーパーヒーローキャラクターたちを紹介します！
 
-<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/sweet-purple.png" width="10%">
+<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/sweet-purple.png" width="57" height="140">
 
 ↑ **Sweet Purple**（制作：Blue）
 明るく元気なキャラクター。
 有名なアイドルになって美味しいものを食べることを夢見ています。
 かわいいポーズが得意。
 
-<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink.png" width="10%">
+<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink.png" width="62" height="140">
 
 ↑ **Candy Pink**（制作：Hyper）
 サンプルアバター（Ninja Girl）の別バージョン。
@@ -1147,14 +1175,14 @@ v6では新しいサンプルキャラクター（女の子3体・男の子2体�
 作り笑いが得意。
 かわいいポーズが得意。
 
-<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/maximum-blue.png" width="10%">
+<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/maximum-blue.png" width="66" height="140">
 
 ↑ **Maximum Blue**（制作：Blue）
 活発でエネルギーあふれるキャラクター。
 目が合った女の子は恋に落ちてしまいます。
 クールなポーズが得意。
 
-<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/hyper-yellow.png" width="10%">
+<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/hyper-yellow.png" width="66" height="140">
  
 ↑ **Hyper Yellow**（制作：Blue）
 いつもカッコいいアプリを作ろうと挑戦するが、なぜかいつもふざけたアプリになってしまいます。
@@ -1163,7 +1191,7 @@ Purple と Pink が自分のことを好きだと思っているが、実際に�
 
 | v2 | v3 | v4 | v5 | v6 | v7 | v8 cat |
 |---|---|---|---|---|---|---| 
-| <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v2.png" width="40px"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v3.png" width="45px"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v4.png" width="40px"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v5.png" width="40px"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v6.png" width="40px"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v7.png" width="40px"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v8-cat.png" width="40px"> |
+| <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v2.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v3.png" width="62" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v4.png" width="57" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v5.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v6.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v7.png" width="54" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v8-cat.png" width="61" height="140"> |
 
 **Candy Pink** ↑
 
@@ -1201,7 +1229,8 @@ VRMAアニメーションファイルはライセンスの都合上、拡張機�
 ## アニメーションエディタ *(v4+)*
 
 Click for the YouTube demo ↓
-[![Animation Editor](https://img.youtube.com/vi/igydSW2kMAI/maxresdefault.jpg)](https://www.youtube.com/watch?v=igydSW2kMAI)
+
+<a href="https://www.youtube.com/watch?v=igydSW2kMAI"><img src="https://img.youtube.com/vi/igydSW2kMAI/maxresdefault.jpg" alt="Animation Editor" width="440" height="248"></a>
 
 **Edit Animation** をクリックするとVS Codeの専用タブとしてエディタが開きます：
 
@@ -1244,7 +1273,7 @@ Click for the YouTube demo ↓
 
 チャット入力欄がパネル下部に常時表示されます。メッセージを入力して **→** を押すと送信。アバターがアニメーションし、返答を吹き出しで表示します。
 
-<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/ai-chat.png" width="50%">
+<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/ai-chat.png" width="150" height="280">
 
 入力欄横の **⚙** ボタンでチャット履歴・プロバイダー設定・システムプロンプトを開けます。
 
@@ -1384,7 +1413,8 @@ VS CodeとChrome両対応。
 ## ミリオネアモード *(v12)*
 
 Click for the YouTube demo ↓
-[![AI Avatar v12 Demo](https://img.youtube.com/vi/ACcrC_mWx_U/maxresdefault.jpg)](https://www.youtube.com/shorts/ACcrC_mWx_U)
+
+<a href="https://www.youtube.com/shorts/ACcrC_mWx_U"><img src="https://img.youtube.com/vi/ACcrC_mWx_U/maxresdefault.jpg" alt="AI Avatar v12 Demo" width="440" height="248"></a>
 
 ツールバーの **Millionaire** ラジオボタンでモードを選択：
 
@@ -1403,7 +1433,8 @@ Click for the YouTube demo ↓
 ## ローラーコースターモード *(v14)*
 
 Click for the YouTube demo ↓
-[![AI Avatar v14 Demo](https://img.youtube.com/vi/iyecc2jEQcY/maxresdefault.jpg)](https://www.youtube.com/shorts/iyecc2jEQcY)
+
+<a href="https://www.youtube.com/shorts/iyecc2jEQcY"><img src="https://img.youtube.com/vi/iyecc2jEQcY/maxresdefault.jpg" alt="AI Avatar v14 Demo" width="440" height="248"></a>
 
 ツールバーの **Roller Coaster** ラジオボタンでテーマを選択：
 
@@ -1423,7 +1454,8 @@ Click for the YouTube demo ↓
 *エフェクト制作：[@RutenVeil](https://x.com/RutenVeil)*
 
 Click for the YouTube demo ↓
-[![AI Avatar v15 Demo](https://img.youtube.com/vi/oe025rprCqM/maxresdefault.jpg)](https://www.youtube.com/shorts/oe025rprCqM)
+
+<a href="https://www.youtube.com/shorts/oe025rprCqM"><img src="https://img.youtube.com/vi/oe025rprCqM/maxresdefault.jpg" alt="AI Avatar v15 Demo" width="440" height="248"></a>
 
 **ロードエフェクト**はアバターが最初に読み込まれるときに自動再生されます。ホログラムのスキャンラインが上から下に走り、SF宇宙背景の中からアバターが削り出されるように登場します。
 
@@ -1444,7 +1476,8 @@ Click for the YouTube demo ↓
 ## ネコモード *(v16)*
 
 Click for the YouTube demo ↓
-[![AI Avatar Cat Mode Demo](https://img.youtube.com/vi/2KteUU287zA/maxresdefault.jpg)](https://youtube.com/shorts/2KteUU287zA)
+
+<a href="https://youtube.com/shorts/2KteUU287zA"><img src="https://img.youtube.com/vi/2KteUU287zA/maxresdefault.jpg" alt="AI Avatar Cat Mode Demo" width="440" height="248"></a>
 
 ツールバーの **Cat Mode** ボタンでネコモードのオン/オフを切り替えられます。
 
@@ -1457,7 +1490,8 @@ Click for the YouTube demo ↓
 ## AI Officeモード *(v17)*
 
 Click for the YouTube demo ↓
-[![AI Avatar AI Office Mode Demo](https://img.youtube.com/vi/tjyLC4YIhXE/mqdefault.jpg)](https://youtube.com/shorts/tjyLC4YIhXE)
+
+<a href="https://youtube.com/shorts/tjyLC4YIhXE"><img src="https://img.youtube.com/vi/tjyLC4YIhXE/mqdefault.jpg" alt="AI Avatar AI Office Mode Demo" width="440" height="248"></a>
 
 2体の3Dアバター — **ボス** と **サブ** — がパネルに登場して巡回します。立ち止まって向き合い、吹き出しとTTSで会話します。AIのリアクションのたびに、ボスがサブを呼び出して状況を報告します。
 
@@ -1492,7 +1526,8 @@ Click for the YouTube demo ↓
 ## Kaleidoscopeエフェクト *(v18)*
 
 Click for the YouTube demo ↓
-[![AI Avatar Kaleidoscope Mode Demo](https://img.youtube.com/vi/KBcl5JZrwcQ/maxresdefault.jpg)](https://youtube.com/shorts/KBcl5JZrwcQ)
+
+<a href="https://youtube.com/shorts/KBcl5JZrwcQ"><img src="https://img.youtube.com/vi/KBcl5JZrwcQ/maxresdefault.jpg" alt="AI Avatar Kaleidoscope Mode Demo" width="440" height="248"></a>
 
 ツールバーの **Kaleidoscope** ボタンをクリックすると、背景がアバターの後ろにアニメーション表示されるライブ調整可能な万華鏡シェーダーに切り替わります。
 
@@ -1536,19 +1571,24 @@ Piperは現在の **Gender** 設定に応じて自動的にボイスを選択し
 ## Voxel Avatar *(v19)* *(v20)* *(v21)* *(v22)* *(v23)* *(v26)*
 
 Click for the YouTube demo v26↓
-[![AI Avatar Voxel Avatar Mode v26 Demo](https://img.youtube.com/vi/91f_F8jbG-c/maxresdefault.jpg)](https://youtube.com/shorts/91f_F8jbG-c)
+
+<a href="https://youtube.com/shorts/91f_F8jbG-c"><img src="https://img.youtube.com/vi/91f_F8jbG-c/maxresdefault.jpg" alt="AI Avatar Voxel Avatar Mode v26 Demo" width="440" height="248"></a>
 
 v22↓
-[![AI Avatar Voxel Avatar Mode v22 Demo](https://img.youtube.com/vi/Hm1q03RXCwg/maxresdefault.jpg)](https://youtube.com/shorts/Hm1q03RXCwg)
+
+<a href="https://youtube.com/shorts/Hm1q03RXCwg"><img src="https://img.youtube.com/vi/Hm1q03RXCwg/maxresdefault.jpg" alt="AI Avatar Voxel Avatar Mode v22 Demo" width="440" height="248"></a>
 
 v21↓
-[![AI Avatar Voxel Avatar Mode v21 Demo](https://img.youtube.com/vi/iRlw3OASnWI/maxresdefault.jpg)](https://youtube.com/shorts/iRlw3OASnWI)
+
+<a href="https://youtube.com/shorts/iRlw3OASnWI"><img src="https://img.youtube.com/vi/iRlw3OASnWI/maxresdefault.jpg" alt="AI Avatar Voxel Avatar Mode v21 Demo" width="440" height="248"></a>
 
 v20↓
-[![AI Avatar Voxel Avatar Mode v20 Demo](https://img.youtube.com/vi/8LUaYPmRIYk/maxresdefault.jpg)](https://youtube.com/shorts/8LUaYPmRIYk)
+
+<a href="https://youtube.com/shorts/8LUaYPmRIYk"><img src="https://img.youtube.com/vi/8LUaYPmRIYk/maxresdefault.jpg" alt="AI Avatar Voxel Avatar Mode v20 Demo" width="440" height="248"></a>
 
 v19 ↓
-[![AI Avatar Voxel Avatar Mode v19 Demo](https://img.youtube.com/vi/RnIMtYAWeVQ/maxresdefault.jpg)](https://youtube.com/shorts/RnIMtYAWeVQ)
+
+<a href="https://youtube.com/shorts/RnIMtYAWeVQ"><img src="https://img.youtube.com/vi/RnIMtYAWeVQ/maxresdefault.jpg" alt="AI Avatar Voxel Avatar Mode v19 Demo" width="440" height="248"></a>
 
 **Voxel Avatar** ツールバーボタンをクリックすると、パネルが小さなMinecraft風ミニゲームに切り替わります — アバターがブロックの世界を歩き回り、地形を整地し、花を植えます。
 
@@ -1629,7 +1669,8 @@ v19 ↓
 ## Jev Reactions *(v23)*
 
 Click for the YouTube demo↓
-[![AI Avatar Voxel Avatar Mode v23 Demo](https://img.youtube.com/vi/5gn6hlxRUWY/maxresdefault.jpg)](https://youtube.com/shorts/5gn6hlxRUWY)
+
+<a href="https://youtube.com/shorts/5gn6hlxRUWY"><img src="https://img.youtube.com/vi/5gn6hlxRUWY/maxresdefault.jpg" alt="AI Avatar Voxel Avatar Mode v23 Demo" width="440" height="248"></a>
 
 JevがClaude/Codexへの新しいリクエストの感情を判定し、アバターが反応します。VS Code限定。
 
@@ -1697,7 +1738,8 @@ Muscle Brainは、脳を刺激する究極のワーキングメモリトレー�
 ### 3D *(v25)*
 
 Click for the YouTube demo ↓
-[![AI Avatar v25 Demo 1](https://img.youtube.com/vi/Fmc6esopt4k/maxresdefault.jpg)](https://www.youtube.com/watch?v=Fmc6esopt4k)
+
+<a href="https://www.youtube.com/watch?v=Fmc6esopt4k"><img src="https://img.youtube.com/vi/Fmc6esopt4k/maxresdefault.jpg" alt="AI Avatar v25 Demo 1" width="440" height="248"></a>
 
 タイトル下の**3D**を選ぶと、同じMuscle Brainタブで数字やブロックを使ったトレーニングができます。言語とサウンドは2Dと共有し、その他の設定・スコア履歴・継続日数は別に保存します。*(v25)*
 
@@ -1723,30 +1765,35 @@ Click for the YouTube demo ↓
 - **3D表示** — ドラッグで視点を変更できます。軸はBlenderと同じで、**+Xは右、+Yは奥、+Zは上**です。*(v25)*
 - **結果と記録** — 正解で1点獲得し、1秒後に次へ進みます。新記録ではMr. Brainが回転し、金色の紙吹雪か脳の絵文字がランダムに出ます。通常の正解ではカラフルな紙吹雪が出ます。不正解は「戻る」を押すまで表示し、ブロックでは正しい位置を緑、誤った選択を赤で示し、数字では正しい数字を示します。ベストスコア、メダル、継続日数の節目で進歩を確認できます。*(v25)*
 
-<a id="avatar-run-v25-jp"></a>
+<a id="avatar-run-v25-v29-jp"></a>
 
-## Avatar Run *(v25)*
+## Avatar Run *(v25)* *(v29)*
 
-Click for the YouTube demo ↓
-[![AI Avatar v25 Demo 2](https://img.youtube.com/vi/XFJPhHryzYg/maxresdefault.jpg)](https://www.youtube.com/watch?v=XFJPhHryzYg)
+Click for the YouTube demo v29↓
+
+<a href="https://www.youtube.com/watch?v=pos9qaynfuY"><img src="https://img.youtube.com/vi/pos9qaynfuY/maxresdefault.jpg" alt="AI Avatar v29 Demo" width="440" height="248"></a>
+
+v25↓
+
+<a href="https://www.youtube.com/watch?v=XFJPhHryzYg"><img src="https://img.youtube.com/vi/XFJPhHryzYg/maxresdefault.jpg" alt="AI Avatar v25 Demo 2" width="440" height="248"></a>
 
 Avatar Runは球体を傾けて遊ぶ3Dコースゲームです。ミニアバターで開始し、AvatarをOffにするとビー玉に切り替えられます。透明な球体の中に長く曲がりくねったコースがあり、球体ごと傾けて回して、落ちないようにアバターやビー玉をStartからGoalへ導きます。コースは毎回新しく生成され、球体は透けているので、次にコースがどこへ続くかいつでも見えます。
 
 **Settings → Avatar Run**から、VS Codeでは専用のエディタータブ、Chromeでは別のブラウザータブで遊べます。
 
-| 操作 | 内容 |
-|---|---|
-| **Drag / WASD / ↑ ↓ ← →** | 球体を傾ける |
-| **Q / E** | 球体を反時計回り／時計回りに回す |
-| **Scroll** | ズームイン・ズームアウト |
-| **Start rolling** | ゲームを開始 |
-| **Pause / Resume** | 一時停止・再開（**Esc**でも可） |
-| **Restart** | 同じコースをStartからやり直す |
-| **New Track** | 新しいコースを生成 |
-| **Reset Zoom** | カメラのズームを初期状態に戻す |
-| **Mode: Normal / Rainbow** | 進行状況を保ったまま見た目を切り替え。開くたびにRainbowで開始 |
-| **Avatar: Off / On** | ビー玉と選択中のミニアバターを切り替え。初期状態はOn。操作と物理挙動は同じで、ミニアバターのスカート・髪の揺れは無効 |
-| **Counters** | ⏱️ タイム · 💥 落下回数 · 🚩 チェックポイント · 📈 コースの進行度 |
+| 操作 | 内容 | Ver |
+|---|---|---|
+| **Drag / WASD / ↑ ↓ ← →** | 球体を傾ける | v25 |
+| **Q / E** | 球体を反時計回り／時計回りに回す | v25 |
+| **Scroll** | ズームイン・ズームアウト | v25 |
+| **Start rolling** | ゲームを開始 | v25 |
+| **Pause / Resume** | 一時停止・再開（**Esc**でも可） | v25 |
+| **Restart** | 同じコースをStartからやり直す | v25 |
+| **New Track** | 新しいコースを生成 | v25 |
+| **Reset Zoom** | カメラのズームを初期状態に戻す | v25 |
+| **Mode: Normal / Rainbow / Snow** | 進行状況を保ったまま見た目を切り替え。開くたびにRainbowで開始 | v25 / v29 |
+| **Avatar: Off / On** | ビー玉と選択中のミニアバターを切り替え。初期状態はOn。操作と物理挙動は同じで、ミニアバターのスカート・髪の揺れは無効 | v25 |
+| **Counters** | ⏱️ タイム · 💥 落下回数 · 🚩 チェックポイント · 📈 コースの進行度 | v25 |
 
 ### コースで起きること
 
@@ -1756,7 +1803,8 @@ Avatar Runは球体を傾けて遊ぶ3Dコースゲームです。ミニアバ�
 - **チェックポイント** — コースに5か所。落ちても最後に到達したチェックポイントへ、水平で安全な状態で戻ります *(v25)*
 - **進行の案内** — 開始・落下・再開・ゴールのメッセージを球体の上に表示。開始時と再開時にはビー玉の周囲が光り、通過したチェックポイントの線はコースと同じ色になります。
 - **ゴール演出** — 残った虹色の球が赤から紫の順に素早く弾け、大きな立体の粒が3秒かけて広がりながら消えます。
-- **Normal / Rainbow** — Normalは白背景と黄色のコース。Rainbowは黒背景と赤から紫へ滑らかに変わるコースで、ランダムに浮かぶ大小の色付きの球に触れると弾けます。RestartまたはNew Trackで球が復活し、ビー玉の動きには影響しません。
+- **Normal / Rainbow** — Normalは白背景と黄色のコース。Rainbowは黒背景と赤から紫へ滑らかに変わるコースで、ランダムに浮かぶ大小の色付きの球に触れると弾けます。RestartまたはNew Trackで球が復活し、ビー玉の動きには影響しません。 *(v25)*
+- **Snow** — 氷のような青いコースに白い雪の結晶が降り続け、ドラッグすると舞います。雪はゲームの動きに影響しません。*(v29)*
 - **ビー玉の見やすさ** — ビー玉を隠すコースが透けて見えます。中央の穴は左右どちらからも通過でき、穴に落ちるとチェックポイントへ戻ります *(v25)*
 - **XYZガイド** — Blender風の軸ガイドで上方向を表示。重力は−Z方向にかかります *(v25)*
 
@@ -1765,9 +1813,10 @@ Avatar Runは球体を傾けて遊ぶ3Dコースゲームです。ミニアバ�
 ## AI Avatar Security *(v27)* *(v28)*
 
 Click for the YouTube demo↓
-[![AI Avatar Security v28 Demo](https://img.youtube.com/vi/T6rMH6Q3OcY/maxresdefault.jpg)](https://youtube.com/shorts/T6rMH6Q3OcY)
 
-[![AI Avatar Security v27 Demo](https://img.youtube.com/vi/I2uPQeGdz14/maxresdefault.jpg)](https://youtube.com/shorts/I2uPQeGdz14)
+<a href="https://youtube.com/shorts/T6rMH6Q3OcY"><img src="https://img.youtube.com/vi/T6rMH6Q3OcY/maxresdefault.jpg" alt="AI Avatar Security v28 Demo" width="440" height="248"></a>
+
+<a href="https://youtube.com/shorts/I2uPQeGdz14"><img src="https://img.youtube.com/vi/I2uPQeGdz14/maxresdefault.jpg" alt="AI Avatar Security v27 Demo" width="440" height="248"></a>
 
 > 本機能は、セキュリティの専門家ではない開発者が学習目的で作成した試験機能です。出力は参考情報であり、正確性や安全性を保証しません。出力およびその利用について、作者は責任を負いません。詳しくは末尾の免責事項をご確認ください。
 
@@ -1836,7 +1885,7 @@ Claude Codeだけでなく、**Codex** の作業にもアバターが反応し�
 
 **Giant Mode** ボタンをクリックすると、アバターをドラッグ・リサイズ可能なオーバーレイとしてどのウェブページにも表示できます。ページ上のAI活動を検出してアバターが反応します。
 
-![ジャイアントモード](https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/giant-mode.png)
+<img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/giant-mode.png" alt="ジャイアントモード" width="440" height="210">
 
 ---
 
@@ -1864,7 +1913,8 @@ Claude Codeだけでなく、**Codex** の作業にもアバターが反応し�
 ## Cursor Avatar *(v18)*
 
 Click for the YouTube demo ↓
-[![Cursor Avatar v1 Demo](https://img.youtube.com/vi/qMxZJqRQXg8/maxresdefault.jpg)](https://www.youtube.com/watch?v=qMxZJqRQXg8)
+
+<a href="https://www.youtube.com/watch?v=qMxZJqRQXg8"><img src="https://img.youtube.com/vi/qMxZJqRQXg8/maxresdefault.jpg" alt="Cursor Avatar v1 Demo" width="440" height="248"></a>
 
 [Cursor Avatar](https://github.com/webdeveloperhyper/cursor-avatar)は、画面上のどこをクリックしてもカーソル付近にVRMアバターが登場して反応する、スピンオフのデスクトップアプリです。この拡張機能とは別のダウンロードが必要です — セットアップ方法や詳細は専用リポジトリをご覧ください。
 
@@ -1875,7 +1925,8 @@ Click for the YouTube demo ↓
 ## Notification Avatar *(v19)*
 
 Click for the YouTube demo ↓
-[![Notification Avatar v1 Demo](https://img.youtube.com/vi/0SCemZqVo4w/maxresdefault.jpg)](https://www.youtube.com/watch?v=0SCemZqVo4w)
+
+<a href="https://www.youtube.com/watch?v=0SCemZqVo4w"><img src="https://img.youtube.com/vi/0SCemZqVo4w/maxresdefault.jpg" alt="Notification Avatar v1 Demo" width="440" height="248"></a>
 
 [Notification Avatar](https://github.com/webdeveloperhyper/notification-avatar)は、Claude CodeまたはCodexがあなたの入力を必要としたとき、またはタスクを完了したときに、画面の隅にVRMアバターが現れて反応する、スピンオフのデスクトップ companion アプリです。VS Codeを開いていなくても、Claude Code/Codex CLIのフックに直接反応するので動作します。この拡張機能とは別のダウンロードが必要です — セットアップ方法や詳細は専用リポジトリをご覧ください。
 
@@ -1896,6 +1947,16 @@ Click for the YouTube demo ↓
 [VS Code版プライバシーポリシー](https://github.com/webdeveloperhyper/ai-avatar/blob/main/PRIVACY.md)
 
 ## ロードマップ
+
+**v29** ✅
+- ❄️ [Avatar Run Snowモード](#avatar-run-v25-v29-jp) — 白い雪の結晶が舞うスノードームで遊べます。
+- 🎨 拡張機能のアイコンを更新し、READMEを整理して、画像・デモ動画のサムネイルサイズを統一。
+
+**v30** — 近日公開！
+- 🎉 さらに楽しいアップデート
+
+<details>
+<summary>左の三角をクリックして過去の全バージョン履歴を見る（v1〜v28）</summary>
 
 **v1** ✅
 - VS CodeサイドバーにVRMキャラクター表示
@@ -2042,7 +2103,7 @@ Click for the YouTube demo ↓
 
 **v25** ✅
 - 🧠 [Muscle Brain 3D](#muscle-brain-v24-v25-jp) — 数字とブロックで空間記憶をトレーニング
-- 🎱 [Avatar Run](#avatar-run-v25-jp) — 透明な3D球体を傾けて回し、中の曲がりくねったコースでビー玉を転がすゲーム
+- 🎱 [Avatar Run](#avatar-run-v25-v29-jp) — 透明な3D球体を傾けて回し、中の曲がりくねったコースでビー玉を転がすゲーム
 
 **v26** ✅
 - ❄️ [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-jp) アップデート — 雪が降り、庭が雪化粧する冬を追加
@@ -2055,7 +2116,6 @@ Click for the YouTube demo ↓
 - ✨ [Securityスパークル](#ai-avatar-security-v27-v28-jp) — 検査で報告がないとアバターがきらきら光ります。
 - 📁 [シークレット検査の除外](#ai-avatar-security-v27-v28-jp) — 検査しないフォルダーを指定できます。
 
-**v29** — 近日公開！
-- 🎉 さらに楽しいアップデート
+</details>
 
 [↑ ページトップへ戻る](#ai-avatar)
