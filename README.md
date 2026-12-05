@@ -30,7 +30,7 @@ Click for the YouTube demo ↓
 - **v18,v19,v20** → [AI Avatar v20, Cursor Avatar, Notification Avatar (Voxel Avatar)🧊](https://dev.to/webdeveloperhyper/ai-avatar-v20-cursor-avatar-notification-avatar-voxel-avatar-4dd2)
 - **v21,v22,v23,v24,v25** → [AI Avatar v25 (Avatar Run, Voxel Avatar, Muscle Brain)💪](https://dev.to/webdeveloperhyper/ai-avatar-v25-avatar-run-voxel-avatar-muscle-brain-5gi3)
 - **v26,v27,v28** → [AI Avatar v28 (Security Support, Voxel Avatar)🛡️](https://dev.to/webdeveloperhyper/ai-avatar-v28-security-support-voxel-avatar-2i5i)
-- **v29** → coming soon!
+- **v29,v30** → coming soon!
 
 ---
 
@@ -120,7 +120,7 @@ Makes cute poses.
 <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink.png" width="62" height="140">
 
 ↑ **Candy Pink** (Creater: Hyper)
-Another face of the sample avatar (Ninja Girl).
+Another face of the original sample avatar (Ninja Girl).
 kind and considerate.
 Good at making fake smiles.
 Makes cute poses.
@@ -139,13 +139,23 @@ Always trying to make a cool app, but always ends up making a silly app.
 He thinks Purple and Pink like him, but they are just using him.
 Makes silly poses.
 
-| v2 | v3 | v4 | v5 | v6 | v7 | v8 cat |
-|---|---|---|---|---|---|---| 
-| <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v2.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v3.png" width="62" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v4.png" width="57" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v5.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v6.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v7.png" width="54" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v8-cat.png" width="61" height="140"> |
+| v2 | v3 | v4 | v5 | v6 | v7 | v8 cat | v9 |
+|---|---|---|---|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v2.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v3.png" width="62" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v4.png" width="57" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v5.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v6.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v7.png" width="54" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v8-cat.png" width="61" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v9.png" alt="Candy Pink v9" width="61" height="140"> |
 
 **Candy Pink** ↑
 
 👉 **[Download Candy Pink from GitHub](https://github.com/webdeveloperhyper/ai-avatar/tree/main/avatars)**
+
+In v30, the main avatar changes from Ninja Girl to Candy Pink v9 in VS Code and Chrome!
+
+| Before: Ninja Girl | v30: Candy Pink v9 |
+|---|---|
+| <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/ninja-girl.png" alt="Ninja Girl" width="54" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v9.png" alt="Candy Pink v9" width="61" height="140"> |
+
+Click for the YouTube demo v30↓
+
+<a href="https://www.youtube.com/watch?v=V6gcdTfzyP4"><img src="https://img.youtube.com/vi/V6gcdTfzyP4/maxresdefault.jpg" alt="AI Avatar v30 Main Avatar Makeover Demo" width="440" height="248"></a>
 
 ---
 
@@ -876,15 +886,14 @@ Click for the YouTube demo ↓
 
 ## Roadmap
 
-**v29** ✅
-- ❄️ [Avatar Run Snow mode](#avatar-run-v25-v29) — play inside a snow globe with gently falling white snowflakes.
-- 🎨 Refreshed extension icons, simplified the README, and standardized image and demo thumbnail sizes.
+**v30** ✅
+- ✨ Main avatar makeover in VS Code and Chrome!
 
-**v30** — Coming soon!
+**v31** — Coming soon!
 - 🎉 More fun updates
 
 <details>
-<summary>Click the triangle on the left to view the full version history (v1–v28)</summary>
+<summary>Click the triangle on the left to view the full version history (v1–v29)</summary>
 
 **v1** ✅
 - VRM character in VS Code sidebar
@@ -1044,6 +1053,10 @@ Click for the YouTube demo ↓
 - ✨ [Security Sparkles](#ai-avatar-security-v27-v28) — the avatar shines when a check reports no findings.
 - 📁 [Secret Check Exclusions](#ai-avatar-security-v27-v28) — choose folders to skip when checking for secrets.
 
+**v29** ✅
+- ❄️ [Avatar Run Snow mode](#avatar-run-v25-v29) — play inside a snow globe with gently falling white snowflakes.
+- 🎨 Refreshed extension icons, simplified the README, and standardized image and demo thumbnail sizes.
+
 </details>
 
 [↑ Back to top](#ai-avatar)
@@ -1080,7 +1093,7 @@ Click for the YouTube demo ↓
 - **v18,v19,v20** → [AI Avatar v20, Cursor Avatar, Notification Avatar (Voxel Avatar)🧊](https://dev.to/webdeveloperhyper/ai-avatar-v20-cursor-avatar-notification-avatar-voxel-avatar-4dd2)
 - **v21,v22,v23,v24,v25** → [AI Avatar v25 (Avatar Run, Voxel Avatar, Muscle Brain)💪](https://dev.to/webdeveloperhyper/ai-avatar-v25-avatar-run-voxel-avatar-muscle-brain-5gi3)
 - **v26,v27,v28** → [AI Avatar v28 (Security Support, Voxel Avatar)🛡️](https://dev.to/webdeveloperhyper/ai-avatar-v28-security-support-voxel-avatar-2i5i)
-- **v29** → coming soon!
+- **v29,v30** → coming soon!
 
 ---
 
@@ -1170,7 +1183,7 @@ v6では新しいサンプルキャラクター（女の子3体・男の子2体�
 <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink.png" width="62" height="140">
 
 ↑ **Candy Pink**（制作：Hyper）
-サンプルアバター（Ninja Girl）の別バージョン。
+初代サンプルアバター（Ninja Girl）の別バージョン。
 優しくて思いやりがあります。
 作り笑いが得意。
 かわいいポーズが得意。
@@ -1189,13 +1202,23 @@ v6では新しいサンプルキャラクター（女の子3体・男の子2体�
 Purple と Pink が自分のことを好きだと思っているが、実際には利用されているだけ。
 変なポーズが得意。
 
-| v2 | v3 | v4 | v5 | v6 | v7 | v8 cat |
-|---|---|---|---|---|---|---| 
-| <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v2.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v3.png" width="62" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v4.png" width="57" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v5.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v6.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v7.png" width="54" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v8-cat.png" width="61" height="140"> |
+| v2 | v3 | v4 | v5 | v6 | v7 | v8 cat | v9 |
+|---|---|---|---|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v2.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v3.png" width="62" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v4.png" width="57" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v5.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v6.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v7.png" width="54" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v8-cat.png" width="61" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v9.png" alt="Candy Pink v9" width="61" height="140"> |
 
 **Candy Pink** ↑
 
 👉 **[GitHubからCandy Pinkをダウンロード](https://github.com/webdeveloperhyper/ai-avatar/tree/main/avatars)**
+
+v30では、VS CodeとChromeのメインアバターがNinja GirlからCandy Pink v9に変わります！
+
+| 変更前：Ninja Girl | v30：Candy Pink v9 |
+|---|---|
+| <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/ninja-girl.png" alt="Ninja Girl" width="54" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v9.png" alt="Candy Pink v9" width="61" height="140"> |
+
+Click for the YouTube demo v30↓
+
+<a href="https://www.youtube.com/watch?v=V6gcdTfzyP4"><img src="https://img.youtube.com/vi/V6gcdTfzyP4/maxresdefault.jpg" alt="AI Avatar v30 メインアバターのイメチェン デモ" width="440" height="248"></a>
 
 ---
 
@@ -1948,15 +1971,14 @@ Click for the YouTube demo ↓
 
 ## ロードマップ
 
-**v29** ✅
-- ❄️ [Avatar Run Snowモード](#avatar-run-v25-v29-jp) — 白い雪の結晶が舞うスノードームで遊べます。
-- 🎨 拡張機能のアイコンを更新し、READMEを整理して、画像・デモ動画のサムネイルサイズを統一。
+**v30** ✅
+- ✨ VS CodeとChromeのメインアバターをイメチェン！
 
-**v30** — 近日公開！
+**v31** — 近日公開！
 - 🎉 さらに楽しいアップデート
 
 <details>
-<summary>左の三角をクリックして過去の全バージョン履歴を見る（v1〜v28）</summary>
+<summary>左の三角をクリックして過去の全バージョン履歴を見る（v1〜v29）</summary>
 
 **v1** ✅
 - VS CodeサイドバーにVRMキャラクター表示
@@ -2115,6 +2137,10 @@ Click for the YouTube demo ↓
 - 📰 [Securityニュース](#ai-avatar-security-v27-v28-jp) — CISとNCSCの記事タイトルを英語で表示し、リンクから原文を開けます。
 - ✨ [Securityスパークル](#ai-avatar-security-v27-v28-jp) — 検査で報告がないとアバターがきらきら光ります。
 - 📁 [シークレット検査の除外](#ai-avatar-security-v27-v28-jp) — 検査しないフォルダーを指定できます。
+
+**v29** ✅
+- ❄️ [Avatar Run Snowモード](#avatar-run-v25-v29-jp) — 白い雪の結晶が舞うスノードームで遊べます。
+- 🎨 拡張機能のアイコンを更新し、READMEを整理して、画像・デモ動画のサムネイルサイズを統一。
 
 </details>
 
