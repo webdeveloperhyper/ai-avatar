@@ -1,6 +1,6 @@
 # Privacy Policy — AI Avatar VS Code Extension
 
-Last updated: 2026-11-06
+Last updated: 2026-11-30
 
 ## Data Collection
 
@@ -18,6 +18,19 @@ information with the extension developer.
 - The Pose Capture tool optionally accesses your camera to capture body poses
   and export animation files. Camera frames are processed locally, not uploaded
   or recorded as video. Close the capture page to end camera use.
+
+## Flashcards
+
+- Flashcards saves deck names, words, meanings, and review progress locally in
+  VS Code extension storage. CSV files are read when you choose Import CSV.
+  Flashcards does not send this data to the extension developer or external services.
+- Optional Anki mode communicates with AnkiConnect at `127.0.0.1:8765` on the
+  same computer. It reads Anki decks and card text and submits your ratings to
+  Anki's collection. Anki cards are not copied into the extension's local decks.
+  An unsaved API key is kept in memory until disconnection or panel closure.
+  If you select Remember in VS Code, the key is saved in VS Code SecretStorage
+  on this device. Use Forget saved key to remove it.
+  Syncing Anki to other devices is handled separately by Anki and its services.
 
 ## Security Feature
 
