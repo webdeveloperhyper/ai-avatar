@@ -5,7 +5,7 @@
 
 ([日本語の説明は下部をご覧ください / Japanese version below](#ai-avatar日本語))
 
-AI Avatar is a free app where your VRoid (VRM) avatar cheers you with all its might.🤗 It lives in your **VS Code sidebar** (reacts to Claude Code / Codex / GitHub Copilot) or **browser side panel** (reacts to ChatGPT / Claude). Animations and speech bubbles all run without AI too.
+AI Avatar is a free app where your VRoid (VRM) avatar cheers you with all its might.🤗 In the **VS Code sidebar**, it reacts to Claude Code, Codex, and GitHub Copilot activity, avatar clicks, and Enter in the editor. In the **Chrome side panel**, it reacts to webpage left-clicks and Enter in editable fields. Animations and speech bubbles all run without AI too.
 
 **Jump to:** [✨ Features](#features) · [📖 Details](#getting-started) · [🗺️ Roadmap](#roadmap)
 
@@ -30,7 +30,7 @@ Click for the YouTube demo ↓
 - **v18,v19,v20** → [AI Avatar v20, Cursor Avatar, Notification Avatar (Voxel Avatar)🧊](https://dev.to/webdeveloperhyper/ai-avatar-v20-cursor-avatar-notification-avatar-voxel-avatar-4dd2)
 - **v21,v22,v23,v24,v25** → [AI Avatar v25 (Avatar Run, Voxel Avatar, Muscle Brain)💪](https://dev.to/webdeveloperhyper/ai-avatar-v25-avatar-run-voxel-avatar-muscle-brain-5gi3)
 - **v26,v27,v28** → [AI Avatar v28 (Security Support, Voxel Avatar)🛡️](https://dev.to/webdeveloperhyper/ai-avatar-v28-security-support-voxel-avatar-2i5i)
-- **v29,v30** → coming soon!
+- **v29,v30,v31** → coming soon!
 
 ---
 
@@ -38,7 +38,7 @@ Click for the YouTube demo ↓
 
 <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/main.png" width="140" height="280">
 
-- 🎭 **Live reactions** — character automatically reacts when you send a message to AI
+- 🎭 **Live reactions** — in VS Code, reacts to AI coding activity, clicks, and Enter. In Chrome, reacts to webpage left-clicks and Enter in editable fields.
 - 🔀 **[Watcher switching](#watcher-vs-code-only-v2)** *(VS Code only)* — switch between watching Claude Code or GitHub Copilot *(v2)*
 - 🔄 **[Change Avatar](#use-your-own-vrm-character)** — swap your `VRM` character anytime with the button at the top
 - 💃 **[Animations](#animations-v2)** — play `.vrma` motion clips or custom JSON poses; 5 separate toggle buttons: Off / Default / Random *(v7)* / Custom *(v2)* / Custom Random *(v8)* *(v10)*
@@ -79,6 +79,7 @@ Click for the YouTube demo ↓
 - 🎱 **[Avatar Run](#avatar-run-v25-v29)** — tilt and rotate a clear 3D sphere to roll a marble along the winding track inside *(v25)*
 - 🛡️ **[AI Avatar Security](#ai-avatar-security-v27-v28)** — dependency and secret checks, AI review and fix prompts, security news, and avatar reactions. *(v27)* *(v28)*
 - ❄️ **[Avatar Run Snow mode](#avatar-run-v25-v29)** — play inside a snow globe with gently falling white snowflakes. *(v29)*
+- 🗂️ **[Flashcards](#flashcards-v31)** — learn word meanings with spaced review and avatar reactions, and connect to Anki to review your decks. *(v31)*
 
 ---
 
@@ -90,12 +91,13 @@ No setup needed — comes with a built-in sample character.
 1. Install from the VS Code Marketplace
 2. Click the **AI Avatar icon** in the activity bar to open the sidebar
 3. Use Claude Code, Codex, or GitHub Copilot — your avatar reacts automatically
+4. Click the avatar, or press Enter to add a new line in the editor to trigger a reaction
 
 **Chrome**
 1. Install from the Chrome Web Store
 2. Pin it to the toolbar
 3. Click the **AI Avatar icon** and open the Side Panel
-4. Chat on ChatGPT or Claude — your avatar reacts automatically
+4. Left-click on a webpage or press Enter in an editable field to trigger a reaction
 
 ---
 
@@ -139,9 +141,13 @@ Always trying to make a cool app, but always ends up making a silly app.
 He thinks Purple and Pink like him, but they are just using him.
 Makes silly poses.
 
-| v2 | v3 | v4 | v5 | v6 | v7 | v8 cat | v9 |
-|---|---|---|---|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v2.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v3.png" width="62" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v4.png" width="57" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v5.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v6.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v7.png" width="54" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v8-cat.png" width="61" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v9.png" alt="Candy Pink v9" width="61" height="140"> |
+| v2 | v3 | v4 | v5 |
+|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v2.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v3.png" width="62" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v4.png" width="57" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v5.png" width="55" height="140"> |
+
+| v6 | v7 | v8 cat | v9 |
+|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v6.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v7.png" width="54" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v8-cat.png" width="61" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v9.png" alt="Candy Pink v9" width="61" height="140"> |
 
 **Candy Pink** ↑
 
@@ -788,6 +794,78 @@ Open **Security** beside **Muscle Brain** to help prevent unauthorized access an
 >
 > Use it only on projects you own or have permission to inspect. Verify findings and suggested fixes yourself, and back up your project before applying changes. The author accepts no responsibility for decisions, changes, data loss or other loss or damage resulting from use of the feature or its output.
 
+## Flashcards *(v31)*
+
+Learn word meanings with spaced review and avatar reactions. Click **Flashcards**, to the right of **Security**, in VS Code or Chrome.
+
+Connect through **AnkiConnect** to review your existing Anki decks in Flashcards. Reveal a card’s meaning to enjoy avatar animations and themed study-room backgrounds. Your ratings are saved directly to Anki. [Set up the Anki connection](#study-with-anki).
+
+Click for the YouTube demo ↓
+
+<a href="https://www.youtube.com/watch?v=TgBv8vM8Cvg"><img src="https://img.youtube.com/vi/TgBv8vM8Cvg/maxresdefault.jpg" alt="AI Avatar Flashcards v31 Demo" width="440" height="248"></a>
+
+Chrome reuses the existing Flashcards tab. Keep the avatar sidebar open in normal avatar mode to see reactions. Decks and progress are stored separately from VS Code.
+
+### Top controls
+
+| Control | What it does |
+|---|---|
+| **Study** | Review words in the selected deck. |
+| **Manage** | Add and edit words. |
+| **Source** | Choose Local or Anki. When you choose Anki, use the Connect button beside Source. |
+| **Deck** | Choose a deck. |
+| **New deck** | Create a deck in Manage. |
+| **Rename** | Rename the selected deck in Manage. |
+| **Delete deck** | Delete the deck and its cards after confirmation in Manage. |
+| **Refresh** | Reload the review list. |
+| **Lang: EN / JP** | Switch the Flashcards interface and Help between English and Japanese. Card text stays as entered. |
+| **Help** | Open instructions and keyboard shortcuts. |
+
+### Study
+
+Try to recall the meaning before revealing it.
+
+| Control | What it does |
+|---|---|
+| **Show Meaning** | Reveal the answer. Shortcut: Enter / Return. |
+| **Again** | Review the card again in this session. Shortcut: 1. |
+| **Hard** | Choose a shorter review interval. Shortcut: 2. |
+| **Good** | Choose the normal review interval. Shortcut: 3. |
+| **Easy** | Choose a longer review interval. Shortcut: 4. |
+
+The buttons show the next review interval; **d** means days. **Due / New / Left** show the review counts. Long text scrolls inside the card while the buttons stay visible.
+
+### Manage words
+
+| Control | What it does |
+|---|---|
+| **Add card** | Save a word and meaning. |
+| **Edit** | Change a saved card and its next review date, then select **Save changes**. Type the date or use the calendar; **New / not scheduled** resets review progress. |
+| **Delete** | Remove a card. |
+| **Undo deletion** | Restore the last deleted card. |
+| **Search** | Find words or meanings. |
+| **Import CSV** | Preview a UTF-8 CSV file, up to 5 MB. |
+| **Export CSV** | Save all cards in the selected deck with their review progress, including cards hidden by search. |
+| **Import cards** | Save the previewed cards. |
+| **Cancel** | Cancel the import. |
+
+CSV files need `word,meaning` headers. Exports use `word,meaning,step,due` to preserve review progress; dates use `YYYY-MM-DD`. Import a backup into an empty deck to restore it. Invalid rows and exact duplicates are skipped.
+
+### Study with Anki
+
+Choose **Anki** in the Source selector, then **Connect**. In Anki Desktop, install **AnkiConnect** through Tools → Add-ons → Get Add-ons using code `2055492159`, then restart Anki. This first connection requires AnkiConnect **API v1** on `127.0.0.1:8765`; allow access if Anki asks. If you configured an API key, enter it in the connection dialog. In VS Code, select **Remember API key on this device** to save it in SecretStorage. On later connections, leave the field blank to use the saved key. Use **Forget saved key** to remove it. In Chrome, the same option saves the key in local IndexedDB for the extension. This isolates it from websites but does not encrypt it.
+
+Pick an Anki deck and study in the Flashcards tab in VS Code or Chrome. Anki supplies the review order, daily limits, and rating intervals; ratings save directly to its collection. Opening or refreshing a deck selects its overview in Anki. Manage Anki cards and decks in Anki. Local decks stay separate. Use Anki's own Sync for other devices. This first version displays **text only**; images, audio, scripts, and custom styling are not displayed. Revealing a meaning here triggers the avatar; studying in Anki's own window does not. Keep Anki Desktop open on the same computer. VS Code remote extension hosts cannot reach Anki on your local PC through this localhost connection.
+
+### Avatar reactions and saved data
+
+These happen automatically:
+
+- **Avatar reaction** — revealing a meaning shows a smile, heart, and themed objects. Rating a card does not trigger a reaction. *(v31)*
+- **Study rooms** — six soft rooms appear during reactions: Candy, Space, Rainbow, Steampunk, Cyberpunk, and Underwater. Consecutive rooms do not repeat. *(v31)*
+- **Animation setting** — follows the avatar panel’s Animation mode. Off stops body movement; rooms, objects, hearts, and smiles still appear. Keep the avatar panel open in normal avatar mode. *(v31)*
+- **Local storage** — decks and progress stay in each extension’s local storage. VS Code and Chrome do not sync. No API key is needed. *(v31)*
+
 ## Codex Support *(v22)*
 
 Your avatar reacts to **Codex** as well as Claude Code. There's no extra button — leave the watcher on **Claude Code** and Codex activity is picked up alongside it.
@@ -825,7 +903,7 @@ Click the **Messages** button to edit the messages shown in the speech bubble wh
 
 ## Giant Mode *(Chrome only)*
 
-Click the **Giant Mode** button to float the avatar as a draggable, resizable overlay over any web page. The avatar reacts to AI activity detected on the page.
+Click the **Giant Mode** button to float the avatar as a draggable, resizable overlay over the webpage. The avatar reacts when you left-click the page outside the overlay or press Enter in an editable field.
 
 <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/giant-mode.png" alt="Giant Mode" width="440" height="210">
 
@@ -886,14 +964,14 @@ Click for the YouTube demo ↓
 
 ## Roadmap
 
-**v30** ✅
-- ✨ Main avatar makeover in VS Code and Chrome!
+**v31** ✅
+- 🗂️ [Flashcards](#flashcards-v31) — learn word meanings with spaced review and avatar reactions, and connect to Anki to review your decks.
 
-**v31** — Coming soon!
+**v32** — Coming soon!
 - 🎉 More fun updates
 
 <details>
-<summary>Click the triangle on the left to view the full version history (v1–v29)</summary>
+<summary>Click the triangle on the left to view the full version history (v1–v30)</summary>
 
 **v1** ✅
 - VRM character in VS Code sidebar
@@ -1057,6 +1135,9 @@ Click for the YouTube demo ↓
 - ❄️ [Avatar Run Snow mode](#avatar-run-v25-v29) — play inside a snow globe with gently falling white snowflakes.
 - 🎨 Refreshed extension icons, simplified the README, and standardized image and demo thumbnail sizes.
 
+**v30** ✅
+- ✨ Main avatar makeover in VS Code and Chrome!
+
 </details>
 
 [↑ Back to top](#ai-avatar)
@@ -1068,7 +1149,7 @@ Click for the YouTube demo ↓
   <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/top.png" alt="AI Avatar" width="440" height="280">
 </div>
 
-AI Avatarは、推し(自分のVRoid(VRM))が、あなたを全力で応援する無料アプリです。🤗 **VS Codeサイドバー**（Claude Code / Codex / GitHub Copilotに反応）または**ブラウザサイドパネル**（ChatGPT / Claudeに反応）に表示されるVRM 3Dキャラクターです。AIなしでもアニメーションや会話を楽しめます。
+AI Avatarは、推し(自分のVRoid(VRM))が、あなたを全力で応援する無料アプリです。🤗 **VS Codeサイドバー**ではClaude Code、Codex、GitHub Copilotの作業に加え、アバターのクリックやエディターでのEnterキーにも反応します。**Chromeサイドパネル**ではウェブページでの左クリックや入力欄でのEnterキーに反応します。AIなしでもアニメーションや会話を楽しめます。
 
 **セクションへ移動：** [✨ 機能一覧](#機能一覧) · [📖 詳細](#はじめ方) · [🗺️ ロードマップ](#ロードマップ)
 
@@ -1093,7 +1174,7 @@ Click for the YouTube demo ↓
 - **v18,v19,v20** → [AI Avatar v20, Cursor Avatar, Notification Avatar (Voxel Avatar)🧊](https://dev.to/webdeveloperhyper/ai-avatar-v20-cursor-avatar-notification-avatar-voxel-avatar-4dd2)
 - **v21,v22,v23,v24,v25** → [AI Avatar v25 (Avatar Run, Voxel Avatar, Muscle Brain)💪](https://dev.to/webdeveloperhyper/ai-avatar-v25-avatar-run-voxel-avatar-muscle-brain-5gi3)
 - **v26,v27,v28** → [AI Avatar v28 (Security Support, Voxel Avatar)🛡️](https://dev.to/webdeveloperhyper/ai-avatar-v28-security-support-voxel-avatar-2i5i)
-- **v29,v30** → coming soon!
+- **v29,v30,v31** → coming soon!
 
 ---
 
@@ -1101,7 +1182,7 @@ Click for the YouTube demo ↓
 
 <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/main.png" width="140" height="280">
 
-- 🎭 **リアクション** — Claude Code / GitHub Copilotが考え中または返答したとき自動でキャラクターが反応
+- 🎭 **リアクション** — VS CodeではAIコーディングの作業、クリック、エンターキーに反応します。Chromeではウェブページでの左クリックや入力欄でのEnterキーに反応します。
 - 🔀 **[ウォッチャー切り替え](#ウォッチャー-vs-code限定-v2)** *（VS Code限定）* — Claude CodeとGitHub Copilotの監視を切り替え *(v2)*
 - 🔄 **[アバター変更](#自分のvrmキャラクターを使う)** — 上部のボタンで`VRM`キャラクターをいつでも変更可能
 - 💃 **[アニメーション](#アニメーション-v2)** — `.vrma`モーションクリップやカスタムJSONポーズを再生；5つの独立トグルボタン：Off / Default / Random *(v7)* / Custom *(v2)* / Custom Random *(v8)* *(v10)*
@@ -1142,6 +1223,7 @@ Click for the YouTube demo ↓
 - 🎱 **[Avatar Run](#avatar-run-v25-v29-jp)** — 透明な3D球体を傾けて回し、中の曲がりくねったコースでビー玉を転がすゲーム *(v25)*
 - 🛡️ **[AI Avatar Security](#ai-avatar-security-v27-v28-jp)** — 依存関係・シークレットの検査、AIレビュー・修正プロンプト、セキュリティニュース、検査結果に応じたアバターリアクション。*(v27)* *(v28)*
 - ❄️ **[Avatar Run Snowモード](#avatar-run-v25-v29-jp)** — 白い雪の結晶が舞うスノードームで遊べます。 *(v29)*
+- 🗂️ **[Flashcards](#flashcards-v31-jp)** — 単語と意味を、復習スケジュールとアバターの応援で覚えられます。Ankiに接続して、Ankiのデッキも復習できます。 *(v31)*
 
 ---
 
@@ -1153,12 +1235,13 @@ Click for the YouTube demo ↓
 1. VS Code Marketplaceからインストール
 2. アクティビティバーの **AI Avatarアイコン** をクリックしてサイドバーを開く
 3. Claude Code、Codex、またはGitHub Copilotを使う — アバターが自動で反応
+4. アバターをクリックするか、エディターでEnterキーを押して改行すると、アバターが反応します
 
 **Chrome**
 1. Chrome ウェブストアからインストール
 2. ツールバーにピン留め
 3. **AI Avatarアイコン** をクリックしてサイドパネルを開く
-4. ChatGPTまたはClaudeでチャット — アバターが自動で反応
+4. ウェブページを左クリックするか、入力欄でEnterキーを押すと、アバターが反応します
 
 ---
 
@@ -1202,9 +1285,13 @@ v6では新しいサンプルキャラクター（女の子3体・男の子2体�
 Purple と Pink が自分のことを好きだと思っているが、実際には利用されているだけ。
 変なポーズが得意。
 
-| v2 | v3 | v4 | v5 | v6 | v7 | v8 cat | v9 |
-|---|---|---|---|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v2.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v3.png" width="62" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v4.png" width="57" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v5.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v6.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v7.png" width="54" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v8-cat.png" width="61" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v9.png" alt="Candy Pink v9" width="61" height="140"> |
+| v2 | v3 | v4 | v5 |
+|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v2.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v3.png" width="62" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v4.png" width="57" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v5.png" width="55" height="140"> |
+
+| v6 | v7 | v8 cat | v9 |
+|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v6.png" width="55" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v7.png" width="54" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v8-cat.png" width="61" height="140"> | <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/candy-pink-v9.png" alt="Candy Pink v9" width="61" height="140"> |
 
 **Candy Pink** ↑
 
@@ -1867,6 +1954,80 @@ Click for the YouTube demo↓
 >
 > 自身が所有するか、確認の許可を得たプロジェクトだけに使ってください。結果や修正案はご自身で確認し、変更を行う前にバックアップを取ってください。本機能や出力に基づく判断・変更、データ消失、その他の損失・損害について、作者は責任を負いません。
 
+<a id="flashcards-v31-jp"></a>
+
+## Flashcards *(v31)*
+
+単語と意味を、復習スケジュールとアバターの応援で覚えられます。VS CodeまたはChromeで、**Security**の右にある**Flashcards**をクリックします。
+
+**AnkiConnect**で接続すると、いつものAnkiデッキをFlashcardsで復習できます。カードの意味を表示すると、アバターのアニメーションとテーマ付きの学習ルーム背景を楽しめます。復習の評価はAnkiに直接保存されます。[Ankiの接続方法](#ankiで復習する)
+
+YouTubeでデモを見る ↓
+
+<a href="https://www.youtube.com/watch?v=TgBv8vM8Cvg"><img src="https://img.youtube.com/vi/TgBv8vM8Cvg/maxresdefault.jpg" alt="AI Avatar Flashcards v31 デモ動画" width="440" height="248"></a>
+
+Chromeでは既存のFlashcardsタブを再利用します。反応を見るには、通常のアバターモードでサイドバーを開いておきます。デッキと進み具合はVS Codeとは別に保存されます。
+
+### 上部の操作
+
+| 操作 | 内容 |
+|---|---|
+| **Study** | 選んだデッキの単語を復習します。 |
+| **Manage** | 単語の追加・編集をします。 |
+| **Source（ソース）** | Local（ローカル）またはAnkiを選びます。Ankiを選んだら、横にある「接続」を押します。 |
+| **Deck** | デッキを選びます。 |
+| **New deck** | Manageでデッキを作ります。 |
+| **Rename** | Manageでデッキの名前を変えます。 |
+| **Delete deck** | Manageで確認後、デッキと中のカードを削除します。 |
+| **Refresh** | 復習リストを読み直します。 |
+| **Lang: EN / JP** | Flashcardsの画面とヘルプを英語・日本語で切り替えます。カードの内容は入力した言語で表示されます。 |
+| **Help** | 使い方とショートカットを開きます。 |
+
+### 復習
+
+意味を思い出してから、答えを表示します。
+
+| 操作 | 内容 |
+|---|---|
+| **Show Meaning** | 意味を表示します。Enter／Returnでも操作できます。 |
+| **Again** | 今回の復習中にもう一度出します。キー：1。 |
+| **Hard** | 短めの間隔で復習します。キー：2。 |
+| **Good** | 通常の間隔で復習します。キー：3。 |
+| **Easy** | 長めの間隔で復習します。キー：4。 |
+
+ボタンには次の復習までの間隔が表示されます。**d**は日数です。**Due / New / Left**は、復習待ち・未学習・今回の残り枚数です。長い文章はカード内だけでスクロールでき、操作ボタンは表示されたままです。
+
+### 単語の管理
+
+| 操作 | 内容 |
+|---|---|
+| **Add card** | 単語と意味を保存します。 |
+| **Edit** | カードと次の復習日を編集し、**Save changes**で保存します。日付は手入力またはカレンダーで指定でき、**New / not scheduled**で復習の進み具合をリセットできます。 |
+| **Delete** | カードを削除します。 |
+| **Undo deletion** | 最後に削除したカードを戻します。 |
+| **Search** | 単語や意味を検索します。 |
+| **Import CSV** | UTF-8のCSVを確認します。上限は5 MBです。 |
+| **Export CSV** | 検索で隠れているカードも含め、選んだデッキの全カードと復習の進み具合を保存します。 |
+| **Import cards** | 確認したカードを取り込みます。 |
+| **Cancel** | 取り込みを取り消します。 |
+
+CSVの見出しは`word,meaning`にします。書き出すCSVは`word,meaning,step,due`で、復習の進み具合も保存します。日付は`YYYY-MM-DD`形式です。バックアップは空のデッキに取り込んで復元します。不正な行と完全に重複するカードは取り込みません。
+
+### Ankiで復習する
+
+Sourceで**Anki**を選び、**Connect**を押します。Anki DesktopのTools → Add-ons → Get Add-onsに`2055492159`を入力して**AnkiConnect**を入れ、Ankiを再起動してください。この接続には`127.0.0.1:8765`のAnkiConnect **API v1**が必要です。Ankiに許可の確認が出たら許可します。APIキーを設定している場合は接続画面で入力します。VS Codeでは **Remember API key on this device** を選ぶと、キーをSecretStorageに保存できます。次回は入力欄を空欄のまま接続できます。削除するには **Forget saved key** を選びます。Chromeでも同じオプションで拡張機能専用のIndexedDBに保存できます。Webサイトからは分離されますが、暗号化はされません。
+
+Ankiのデッキを選び、VS CodeまたはChromeのFlashcardsタブで復習できます。順番、1日の上限、復習間隔はAnkiが決め、評価はAnkiに直接保存します。デッキを開くときとRefresh時は、Anki側もそのデッキの概要画面に切り替わります。Ankiのカードやデッキの管理はAnkiで行います。Localのデッキとは別です。他の端末への同期にはAnkiのSyncを使います。最初の版は**文字のみ**で、画像・音声・スクリプト・独自の見た目には対応していません。このタブで意味を表示するとアバターが反応します。Anki本体の画面で復習しても反応しません。同じPCでAnki Desktopを開いたまま使ってください。VS Codeのリモート拡張ホストから、このlocalhost接続で手元のPCのAnkiには接続できません。
+
+### アバターの反応と保存
+
+次の動作は自動で行われます。
+
+- **アバターの反応** — 意味を表示すると、笑顔・ハート・テーマに合った小物が現れます。評価ボタンでは反応しません。*(v31)*
+- **Studyルーム** — Candy、Space、Rainbow、Steampunk、Cyberpunk、Underwaterの6部屋が反応中に表示されます。同じ部屋は連続しません。*(v31)*
+- **Animation設定** — アバターパネルの設定に従います。Offでも部屋・小物・ハート・笑顔は表示されます。通常のアバターモードでパネルを開いておきます。*(v31)*
+- **ローカル保存** — デッキと進み具合は各拡張機能内に保存されます。VS CodeとChromeは同期しません。APIキーは不要です。*(v31)*
+
 <a id="codex-support-v22-jp"></a>
 
 ## Codex Support *(v22)*
@@ -1906,7 +2067,7 @@ Claude Codeだけでなく、**Codex** の作業にもアバターが反応し�
 
 ## ジャイアントモード *（Chrome限定）*
 
-**Giant Mode** ボタンをクリックすると、アバターをドラッグ・リサイズ可能なオーバーレイとしてどのウェブページにも表示できます。ページ上のAI活動を検出してアバターが反応します。
+**Giant Mode** ボタンをクリックすると、アバターがドラッグ・リサイズ可能なオーバーレイとしてウェブページに表示されます。オーバーレイの外を左クリックするか、入力欄でEnterキーを押すと、アバターが反応します。
 
 <img src="https://raw.githubusercontent.com/webdeveloperhyper/ai-avatar/main/docs/images/giant-mode.png" alt="ジャイアントモード" width="440" height="210">
 
@@ -1971,14 +2132,14 @@ Click for the YouTube demo ↓
 
 ## ロードマップ
 
-**v30** ✅
-- ✨ VS CodeとChromeのメインアバターをイメチェン！
+**v31** ✅
+- 🗂️ [Flashcards](#flashcards-v31-jp) — 単語と意味を、復習スケジュールとアバターの応援で覚えられます。Ankiに接続して、Ankiのデッキも復習できます。
 
-**v31** — 近日公開！
+**v32** — 近日公開！
 - 🎉 さらに楽しいアップデート
 
 <details>
-<summary>左の三角をクリックして過去の全バージョン履歴を見る（v1〜v29）</summary>
+<summary>左の三角をクリックして過去の全バージョン履歴を見る（v1〜v30）</summary>
 
 **v1** ✅
 - VS CodeサイドバーにVRMキャラクター表示
@@ -2141,6 +2302,9 @@ Click for the YouTube demo ↓
 **v29** ✅
 - ❄️ [Avatar Run Snowモード](#avatar-run-v25-v29-jp) — 白い雪の結晶が舞うスノードームで遊べます。
 - 🎨 拡張機能のアイコンを更新し、READMEを整理して、画像・デモ動画のサムネイルサイズを統一。
+
+**v30** ✅
+- ✨ VS CodeとChromeのメインアバターをイメチェン！
 
 </details>
 
