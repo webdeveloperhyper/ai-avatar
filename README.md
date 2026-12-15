@@ -30,7 +30,7 @@ Click for the YouTube demo ↓
 - **v18,v19,v20** → [AI Avatar v20, Cursor Avatar, Notification Avatar (Voxel Avatar)🧊](https://dev.to/webdeveloperhyper/ai-avatar-v20-cursor-avatar-notification-avatar-voxel-avatar-4dd2)
 - **v21,v22,v23,v24,v25** → [AI Avatar v25 (Avatar Run, Voxel Avatar, Muscle Brain)💪](https://dev.to/webdeveloperhyper/ai-avatar-v25-avatar-run-voxel-avatar-muscle-brain-5gi3)
 - **v26,v27,v28** → [AI Avatar v28 (Security Support, Voxel Avatar)🛡️](https://dev.to/webdeveloperhyper/ai-avatar-v28-security-support-voxel-avatar-2i5i)
-- **v29,v30,v31** → coming soon!
+- **v29,v30,v31,v32** → coming soon!
 
 ---
 
@@ -63,14 +63,14 @@ Click for the YouTube demo ↓
 - 🕺 **Richer idle animations** — random cycle picks from neck tilt / body tilt / whole-body gravity lean each interval *(v11)*
 - 🪙 **[Millionaire Mode](#millionaire-mode-v12)** — 3D coin or diamond fountain bursts from the avatar on every reaction *(v12)*
 - 🎢 **[Roller Coaster Mode](#roller-coaster-mode-v14)** — avatar rides a 3D roller coaster in Default, Rainbow, or Water theme *(v14)*
-- 🎆 **[Background Effects](#background-effects-v15)** — loading and 5 reaction backgrounds (Galaxy, Magic, Cyber, Comic, Idol Stage) randomly appear on each reaction *(v15)*
+- 🎆 **[Background Effects](#background-effects-v15-v32)** — choose from five animated backgrounds and 12 rooms with floating objects *(v15)*
 - 🐱 **[Cat Mode](#cat-mode-v16)** — avatar speaks like a cat (meow/にゃ flavor) with full contextual message support *(v16)*
 - 🏢 **[AI Office Mode](#ai-office-mode-v17)** — boss and sub avatars patrol the panel and report to each other with speech bubbles and TTS *(v17)*
 - 🐾 **[Launch Catbot](#catbot-v17)** — launch the AI catbot app directly from the sidebar *(v17)*
 - 🐾 **[Catbot avatar](#catbot-v17)** — the AI catbot collaborator appears as a live 3D VRM avatar in the panel *(v17)*
 - 🌀 **[Kaleidoscope Effect](#kaleidoscope-effect-v18)** — animated kaleidoscope background with live tuning controls (sides, speed, color, warmth, symmetry, zoom) *(v18)*
 - 🗣️ **[Piper TTS](#piper-tts-v18)** *(VS Code only)* — EN local TTS via an automatically-downloaded native binary, no Python required and faster than Kokoro *(v18)*
-- 🧊 **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26)** — Minecraft-like mini-game where your avatar walks, terraforms terrain, plants flowers, and place animals *(v19)* *(v20)* *(v21)* *(v22)* *(v23)* *(v26)*
+- 🧊 **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32)** — Minecraft-like mini-game where your avatar walks, terraforms terrain, plants flowers, and place animals *(v19)* *(v20)* *(v21)* *(v22)* *(v23)* *(v26)*
 - 🤖 **[Codex Support](#codex-support-v22)** *(VS Code only)* — avatar also reacts to Codex CLI and Codex VS Code extension activity alongside Claude Code *(v22)*
 - ❤️ **[Jev Reactions](#jev-reactions-v23)** *(VS Code only)* — sentiment-based avatar reactions with 3D hearts, broken hearts, stars, fire and tears *(v23)*
 - 📊 **[Dev Log](#dev-log-v23)** *(VS Code only)* — request categories and daily, weekly and all-time history for Claude and Codex *(v23)*
@@ -80,6 +80,8 @@ Click for the YouTube demo ↓
 - 🛡️ **[AI Avatar Security](#ai-avatar-security-v27-v28)** — dependency and secret checks, AI review and fix prompts, security news, and avatar reactions. *(v27)* *(v28)*
 - ❄️ **[Avatar Run Snow mode](#avatar-run-v25-v29)** — play inside a snow globe with gently falling white snowflakes. *(v29)*
 - 🗂️ **[Flashcards](#flashcards-v31)** — learn word meanings with spaced review and avatar reactions, and connect to Anki to review your decks. *(v31)*
+- 🌙 **[Voxel Avatar — Day and Night](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32)** — watch the garden shift from sunrise to starry skies as animals settle down to sleep. *(v32)*
+- 🎆 **[Background Effects](#background-effects-v15-v32)** — new animated rooms with randomized entrances and floating-object animations. *(v32)*
 
 ---
 
@@ -413,9 +415,9 @@ The avatar stands on a skateboard-shaped cart and rides the full looping track. 
 
 ---
 
-## Background Effects *(v15)*
+## Background Effects *(v15)* *(v32)*
 
-*Effects designed by [@RutenVeil](https://x.com/RutenVeil).*
+*Default background effects designed by [@RutenVeil](https://x.com/RutenVeil).*
 
 Click for the YouTube demo ↓
 
@@ -423,7 +425,7 @@ Click for the YouTube demo ↓
 
 **Loading effect** plays automatically when the avatar first loads — a hologram scan line sweeps from top to bottom, carving the avatar out of the darkness against an SF space background.
 
-**Reaction backgrounds** appear randomly on every reaction. There are 5 themes:
+**Default** is selected on first use. It randomly picks one of five reaction backgrounds.
 
 | Theme | Style |
 |---|---|
@@ -433,7 +435,14 @@ Click for the YouTube demo ↓
 | `Comic` | Comic burst — speech balloons, thunderbolts, and confetti pop out sequentially, then fade leaving only the avatar |
 | `Idol Stage` | Concert stage curtain drops; spotlights swing, glowsticks sway, and hearts burst outward |
 
-The **Effect** button in the toolbar toggles all background effects on/off. Effects are automatically hidden during Roller Coaster mode.
+**Background Effect** also offers two groups of rooms with floating objects.
+
+- **Room 1** includes Candy, Space, Rainbow, Steampunk, Cyberpunk, and Underwater.
+- **Room 2** includes Gold, Roller Coaster, Voxel, Cat, Muscle Brain, and Jungle.
+
+Each selected group has an equal chance on every reaction. Clear all three checkboxes to turn reaction backgrounds off. Roller Coaster mode hides reaction backgrounds.
+
+- **Room animations** — Use the **Default**, **Room 1**, and **Room 2** checkboxes to select background groups. Your choices are saved. Rooms vary how they appear and how their floating objects move. *(v32)*
 
 ---
 
@@ -526,9 +535,13 @@ Piper picks a voice automatically based on the current **Gender** setting, and u
 
 ---
 
-## Voxel Avatar *(v19)* *(v20)* *(v21)* *(v22)* *(v23)* *(v26)*
+## Voxel Avatar *(v19)* *(v20)* *(v21)* *(v22)* *(v23)* *(v26)* *(v32)*
 
-Click for the YouTube demo v26↓
+Click for the YouTube demo v32↓
+
+<a href="https://youtube.com/shorts/NQW1ei2yepM"><img src="https://img.youtube.com/vi/NQW1ei2yepM/maxresdefault.jpg" alt="AI Avatar Voxel Avatar Mode v32 Demo" width="440" height="248"></a>
+
+v26↓
 
 <a href="https://youtube.com/shorts/91f_F8jbG-c"><img src="https://img.youtube.com/vi/91f_F8jbG-c/maxresdefault.jpg" alt="AI Avatar Voxel Avatar Mode v26 Demo" width="440" height="248"></a>
 
@@ -604,11 +617,17 @@ Every count is saved with the world.
 
 Things that happen on their own, without a button.
 
-**Winter** — while the garden is active and visible, 20 minutes of normal weather alternate with 10 minutes of winter. Snow falls intermittently, and the ground, trees, mushrooms, and flower petals gradually turn snowy while keeping their original colors visible. Bees and butterflies rest on flowers, or on the ground if none remain, and resume flying afterward. Season progress is saved. *(v26)*
+**Winter** — while the garden is active and visible, 20 minutes of normal weather alternate with 10 minutes of winter. Snow falls intermittently, and the ground, trees, mushrooms, and flower petals gradually turn snowy while keeping their original colors visible. Season progress is saved. *(v26)*
+
+- **Day and night** — Day lasts 5–8 minutes and night lasts 1–2 minutes, with 10-second sunsets and sunrises. The cycle resumes where you left off. *(v32)*
+- **Night sky** — Look for a full or crescent moon, stars, occasional meteor showers, and auroras on some clear winter nights. Mushrooms glow after dark. *(v32)*
+- **Sleeping animals** — Cats, dogs, hamsters, and birds settle down at night. A floating Zzz may appear above a sleeping animal. Bees and butterflies perch on flowers or the ground at night or during snowfall. They take flight when it’s light and the snow has stopped. *(v32)*
 
 **Clouds and sky** — drifting clouds above the garden and a gradient sky. *(v23)*
 
-**Weather** — it sometimes rains (roughly every 3–6 minutes, for 30–60 seconds): the sky dims, butterflies and birds shelter until it clears, and a rainbow appears as the rain stops *(v20)* *(v22)*
+**Weather** — it sometimes rains (roughly every 3–6 minutes, for 30–60 seconds): the sky dims, butterflies and birds shelter until it clears, and a rainbow appears as daytime rain stops. *(v20)* *(v22)* *(v32)*
+
+- **Thunderstorms** — Some rain showers bring lightning flashes followed by thunder. *(v32)*
 
 **Speech bubbles** — Auto's bubble and speech also fire for manual play: placing or breaking a block, planting a flower, adding an animal, and the weather *(v20)*
 
@@ -862,7 +881,7 @@ Pick an Anki deck and study in the Flashcards tab in VS Code or Chrome. Anki sup
 These happen automatically:
 
 - **Avatar reaction** — revealing a meaning shows a smile, heart, and themed objects. Rating a card does not trigger a reaction. *(v31)*
-- **Study rooms** — six soft rooms appear during reactions: Candy, Space, Rainbow, Steampunk, Cyberpunk, and Underwater. Consecutive rooms do not repeat. *(v31)*
+- **Study rooms** — Flashcards uses all 12 rooms regardless of the Background Effect settings. Each room has three matching floating objects. The same room never appears twice in a row. *(v31)*
 - **Animation setting** — follows the avatar panel’s Animation mode. Off stops body movement; rooms, objects, hearts, and smiles still appear. Keep the avatar panel open in normal avatar mode. *(v31)*
 - **Local storage** — decks and progress stay in each extension’s local storage. VS Code and Chrome do not sync. No API key is needed. *(v31)*
 
@@ -951,7 +970,7 @@ Click for the YouTube demo ↓
 ## Special Thanks
 
 - [@AnnaVi11arrea1](https://github.com/AnnaVi11arrea1) - Catbot creator and v17 collaborator
-- [@RutenVeil](https://x.com/RutenVeil) — Created the background effects in v15 and keeps supporting.
+- [@RutenVeil](https://x.com/RutenVeil) — Designed the Default background effects in v15 and continues to support the project.
 - [@Gramli](https://github.com/Gramli) — Updated in v2 and keeps supporting.
 - [@aryanc193](https://github.com/aryanc193) — Made the avatar collaboration project that is the beginning of AI Avatar and keeps supporting.
 - **Maximum Blue** — Made avatars in v6 and keeps supporting.
@@ -964,14 +983,15 @@ Click for the YouTube demo ↓
 
 ## Roadmap
 
-**v31** ✅
-- 🗂️ [Flashcards](#flashcards-v31) — learn word meanings with spaced review and avatar reactions, and connect to Anki to review your decks.
+**v32** ✅
+- 🌙 [Voxel Avatar — Day and Night](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32) — watch the garden shift from sunrise to starry skies as animals settle down to sleep.
+- 🎆 [Background Effects](#background-effects-v15-v32) — new animated rooms with randomized entrances and floating-object animations.
 
-**v32** — Coming soon!
+**v33** — Coming soon!
 - 🎉 More fun updates
 
 <details>
-<summary>Click the triangle on the left to view the full version history (v1–v30)</summary>
+<summary>Click the triangle on the left to view the full version history (v1–v31)</summary>
 
 **v1** ✅
 - VRM character in VS Code sidebar
@@ -1054,7 +1074,7 @@ Click for the YouTube demo ↓
 - 🐛 Bug fixes: roller coaster CSS and Chrome Giant Mode display
 
 **v15** ✅
-- 🎆 [Background Effects](#background-effects-v15) — SF loading effect on avatar load; 5 animated reaction backgrounds (Galaxy, Magic, Cyber, Comic, Idol Stage) randomly selected on each reaction
+- 🎆 [Background Effects](#background-effects-v15-v32) — SF loading effect on avatar load; 5 animated reaction backgrounds (Galaxy, Magic, Cyber, Comic, Idol Stage) randomly selected on each reaction
 - 💥 Roller Coaster Rainbow mode — large stars now explode into a burst of colored particles when they hit the avatar
 - 🦁 Giant Mode state sync — Effect, bubble visibility, TTS mode, and language now carried over from the panel when opening Giant Mode
 - 🐛 Fix: Animation editor — image picker no longer resets the pose to default; unintended idle/click animations no longer fire while editing
@@ -1086,7 +1106,7 @@ Click for the YouTube demo ↓
 - 🐛 Fix: broken JP links for kept-in-English section names (Speech:Local, Catbot) that collided with their EN anchor
 
 **v19** ✅
-- 🧊 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26) — Minecraft-like mini-game where your avatar walks, terraforms terrain, and plants flowers
+- 🧊 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32) — Minecraft-like mini-game where your avatar walks, terraforms terrain, and plants flowers
 - 🔔 [Notification Avatar](#notification-avatar-v19) — new spin-off desktop app: VRM avatar pops up and reacts whenever Claude Code or Codex needs your attention or finishes a task (https://github.com/webdeveloperhyper/notification-avatar)
 - 🐛 Fix: Kaleidoscope and AI Office now mutually exclusive
 - 🐛 Fix: Kokoro Server no longer silently falls back to VOICEVOX when language was left on JP
@@ -1094,24 +1114,24 @@ Click for the YouTube demo ↓
 - 🎛️ Fix: Mode exclusivity refactored into one shared table
 
 **v20** ✅
-- 🌻 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26) update — Sunflower and Tulip flowers, butterflies that visit and land on flowers, rain with a rainbow, and speech bubbles for manual play
+- 🌻 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32) update — Sunflower and Tulip flowers, butterflies that visit and land on flowers, rain with a rainbow, and speech bubbles for manual play
 
 **v21** ✅
-- 🛤️ [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26) update — build and ride a rail through the garden, cats that wander around, and coin trees that grow and drop coins
+- 🛤️ [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32) update — build and ride a rail through the garden, cats that wander around, and coin trees that grow and drop coins
 - 🎛️ Voxel Avatar controls now open in their own tab
 - 🐛 Fix: narrow panel — toolbar buttons that don't fit a row now wrap to a new line instead of disappearing off the edge
 
 **v22** ✅
-- 🐝 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26) update — bees, dogs, and birds that fly, land, and roam the garden alongside the butterflies and cats
-- 🍃 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26) update — flowers and coin trees sway in the breeze, cats stretch, dogs sniff and wag their tails, and bees linger on flowers
-- 🌼 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26) update — flower clusters, placement previews, 20-step Undo, a golden pulse on changed blocks, and smarter Auto gardening
+- 🐝 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32) update — bees, dogs, and birds that fly, land, and roam the garden alongside the butterflies and cats
+- 🍃 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32) update — flowers and coin trees sway in the breeze, cats stretch, dogs sniff and wag their tails, and bees linger on flowers
+- 🌼 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32) update — flower clusters, placement previews, 20-step Undo, a golden pulse on changed blocks, and smarter Auto gardening
 - 🤖 [Codex Support](#codex-support-v22) *(VS Code only)* — avatar also reacts to Codex CLI and Codex VS Code extension activity alongside Claude Code
 - 🛠️ Modeling Toolkit — a guided image-to-model harness and Model Inspector built to design, measure, and refine every voxel model in the garden *(dev tool, not shipped in the extension)*
 
 **v23** ✅
 - ❤️ [Jev Reactions](#jev-reactions-v23) *(VS Code only)* — sentiment-based avatar reactions with 3D hearts, broken hearts, stars, fire and tears
 - 📊 [Dev Log](#dev-log-v23) *(VS Code only)* — request categories and daily, weekly and all-time history for Claude and Codex
-- ☁️ [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26) update — hamsters, mushrooms, drifting clouds and sky gradients
+- ☁️ [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32) update — hamsters, mushrooms, drifting clouds and sky gradients
 
 **v24** ✅
 - 🧠 [Muscle Brain](#muscle-brain-v24-v25) — ultimate working memory training game that stimulates your brain
@@ -1121,7 +1141,7 @@ Click for the YouTube demo ↓
 - 🎱 [Avatar Run](#avatar-run-v25-v29) — tilt and rotate a clear 3D sphere to roll a marble along the winding track inside
 
 **v26** ✅
-- ❄️ [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26) update — adds winter with falling snow and a snowy garden
+- ❄️ [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32) update — adds winter with falling snow and a snowy garden
 
 **v27** ✅
 - 🛡️ [AI Avatar Security](#ai-avatar-security-v27-v28) — dependency and secret checks, AI review and fix prompts, and avatar reactions.
@@ -1137,6 +1157,9 @@ Click for the YouTube demo ↓
 
 **v30** ✅
 - ✨ Main avatar makeover in VS Code and Chrome!
+
+**v31** ✅
+- 🗂️ [Flashcards](#flashcards-v31) — learn word meanings with spaced review and avatar reactions, and connect to Anki to review your decks.
 
 </details>
 
@@ -1174,7 +1197,7 @@ Click for the YouTube demo ↓
 - **v18,v19,v20** → [AI Avatar v20, Cursor Avatar, Notification Avatar (Voxel Avatar)🧊](https://dev.to/webdeveloperhyper/ai-avatar-v20-cursor-avatar-notification-avatar-voxel-avatar-4dd2)
 - **v21,v22,v23,v24,v25** → [AI Avatar v25 (Avatar Run, Voxel Avatar, Muscle Brain)💪](https://dev.to/webdeveloperhyper/ai-avatar-v25-avatar-run-voxel-avatar-muscle-brain-5gi3)
 - **v26,v27,v28** → [AI Avatar v28 (Security Support, Voxel Avatar)🛡️](https://dev.to/webdeveloperhyper/ai-avatar-v28-security-support-voxel-avatar-2i5i)
-- **v29,v30,v31** → coming soon!
+- **v29,v30,v31,v32** → coming soon!
 
 ---
 
@@ -1207,14 +1230,14 @@ Click for the YouTube demo ↓
 - 🕺 **豊かなアイドルアニメーション** — 首の傾き / 体の傾き / 重力リーンをランダムにサイクル *(v11)*
 - 🪙 **[ミリオネアモード](#ミリオネアモード-v12)** — リアクションのたびにアバターから3Dコインまたはダイヤモンドが噴き出す *(v12)*
 - 🎢 **[ローラーコースターモード](#ローラーコースターモード-v14)** — Default・Rainbow・Waterの3テーマで3Dローラーコースターに乗る *(v14)*
-- 🎆 **[背景エフェクト](#背景エフェクト-v15)** — ロード時のSFエフェクト＋5種類のリアクション背景（Galaxy・Magic・Cyber・Comic・Idol Stage）がリアクション時にランダム表示 *(v15)*
+- 🎆 **[背景エフェクト](#背景エフェクト-v15-v32)** — 5種類のアニメーション背景と小物が浮かぶ12種類の部屋から選べます。 *(v15)*
 - 🐱 **[Catモード](#ネコモード-v16)** — アバターが猫語（meow/にゃ）で話す；全コンテキストメッセージ対応 *(v16)*
 - 🏢 **[AI Officeモード](#ai-officeモード-v17)** — ボスとサブアバターがパネルを巡回し、吹き出しとTTSで会話する *(v17)*
 - 🐾 **[Launch Catbot](#catbot-v17-jp)** — サイドバーのボタンからAI catbotアプリを直接起動 *(v17)*
 - 🐾 **[Catbot avatar](#catbot-v17-jp)** — Catbotコラボレーターがパネルにライブ3DのVRMアバターとして登場 *(v17)*
 - 🌀 **[Kaleidoscopeエフェクト](#kaleidoscopeエフェクト-v18)** — サイド・スピード・カラー・暖かさ・対称性・ズームをライブ調整できるアニメーション万華鏡背景 *(v18)*
 - 🗣️ **[Piper TTS](#piper-tts-v18-jp)** *（VS Code限定）* — 自動ダウンロードされるネイティブバイナリによるEN用ローカルTTS、Python不要でKokoroより高速 *(v18)*
-- 🧊 **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-jp)** — アバターが歩き、地形を整地し、花を植え、動物を配置するMinecraft風ミニゲーム *(v19)* *(v20)* *(v21)* *(v22)* *(v23)* *(v26)*
+- 🧊 **[Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32-jp)** — アバターが歩き、地形を整地し、花を植え、動物を配置するMinecraft風ミニゲーム *(v19)* *(v20)* *(v21)* *(v22)* *(v23)* *(v26)*
 - 🤖 **[Codex Support](#codex-support-v22-jp)** *（VS Code限定）* — Claude Codeに加えて、Codex CLIとCodex VS Code拡張機能の作業にもアバターが反応 *(v22)*
 - ❤️ **[Jev Reactions](#jev-reactions-v23-jp)** *（VS Code限定）* — 感情に合わせて3Dのハート・割れたハート・星・炎・涙でアバターが反応 *(v23)*
 - 📊 **[Dev Log](#dev-log-v23-jp)** *（VS Code限定）* — ClaudeとCodexへのリクエストをカテゴリ別に記録し、日別・週別・全期間の履歴を表示 *(v23)*
@@ -1224,6 +1247,8 @@ Click for the YouTube demo ↓
 - 🛡️ **[AI Avatar Security](#ai-avatar-security-v27-v28-jp)** — 依存関係・シークレットの検査、AIレビュー・修正プロンプト、セキュリティニュース、検査結果に応じたアバターリアクション。*(v27)* *(v28)*
 - ❄️ **[Avatar Run Snowモード](#avatar-run-v25-v29-jp)** — 白い雪の結晶が舞うスノードームで遊べます。 *(v29)*
 - 🗂️ **[Flashcards](#flashcards-v31-jp)** — 単語と意味を、復習スケジュールとアバターの応援で覚えられます。Ankiに接続して、Ankiのデッキも復習できます。 *(v31)*
+- 🌙 **[Voxel Avatar — 昼と夜](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32-jp)** — 朝日から星空へと庭の景色が移り変わり、夜になると動物たちが眠ります。 *(v32)*
+- 🎆 **[Background Effects](#背景エフェクト-v15-v32)** — 新しい部屋が加わり、部屋の登場演出や浮かぶ小物の動きがランダムに変わります。 *(v32)*
 
 ---
 
@@ -1559,9 +1584,9 @@ Click for the YouTube demo ↓
 
 ---
 
-## 背景エフェクト *(v15)*
+## 背景エフェクト *(v15)* *(v32)*
 
-*エフェクト制作：[@RutenVeil](https://x.com/RutenVeil)*
+*[@RutenVeil](https://x.com/RutenVeil) が Default の背景エフェクトを制作しました。*
 
 Click for the YouTube demo ↓
 
@@ -1569,7 +1594,7 @@ Click for the YouTube demo ↓
 
 **ロードエフェクト**はアバターが最初に読み込まれるときに自動再生されます。ホログラムのスキャンラインが上から下に走り、SF宇宙背景の中からアバターが削り出されるように登場します。
 
-**リアクション背景**はリアクションのたびにランダムで表示されます。5種類のテーマがあります：
+初期設定では **Default** のみがオンで、リアクションのたびに次の5種類からランダムに背景が選ばれます。
 
 | テーマ | スタイル |
 |---|---|
@@ -1579,7 +1604,14 @@ Click for the YouTube demo ↓
 | `Comic` | コミック — 吹き出し・雷マーク・紙吹雪がポップコーン式に次々出現し、最後はアバターだけが残る |
 | `Idol Stage` | ステージの幕が上から降りてきて開演；スポットライトが揺れ、サイリウムが振られ、ハートが飛び散る |
 
-ツールバーの **Effect** ボタンで全背景エフェクトのオン/オフを切り替えられます。ローラーコースターモード中はエフェクトが自動的に非表示になります。
+**Background Effect** では、小物が浮かぶ部屋も2つのグループから選べます。
+
+- **Room 1** は Candy、Space、Rainbow、Steampunk、Cyberpunk、Underwater の6種類です。
+- **Room 2** は Gold、Roller Coaster、Voxel、Cat、Muscle Brain、Jungle の6種類です。
+
+リアクションのたびに、チェックしたグループから同じ確率で1つが選ばれます。3つのチェックをすべて外すと背景はオフになります。ローラーコースターモード中は背景エフェクトが非表示になります。
+
+- **部屋のアニメーション** — **Default**、**Room 1**、**Room 2** のチェックボックスで背景グループを選べます。選択は保存され、部屋の登場演出や浮かぶ小物の動きがランダムに変わります。*(v32)*
 
 ---
 
@@ -1676,11 +1708,15 @@ Piperは現在の **Gender** 設定に応じて自動的にボイスを選択し
 
 ---
 
-<a id="voxel-avatar-v19-v20-v21-v22-v23-v26-jp"></a>
+<a id="voxel-avatar-v19-v20-v21-v22-v23-v26-v32-jp"></a>
 
-## Voxel Avatar *(v19)* *(v20)* *(v21)* *(v22)* *(v23)* *(v26)*
+## Voxel Avatar *(v19)* *(v20)* *(v21)* *(v22)* *(v23)* *(v26)* *(v32)*
 
-Click for the YouTube demo v26↓
+Click for the YouTube demo v32↓
+
+<a href="https://youtube.com/shorts/NQW1ei2yepM"><img src="https://img.youtube.com/vi/NQW1ei2yepM/maxresdefault.jpg" alt="AI Avatar Voxel Avatar Mode v32 Demo" width="440" height="248"></a>
+
+v26↓
 
 <a href="https://youtube.com/shorts/91f_F8jbG-c"><img src="https://img.youtube.com/vi/91f_F8jbG-c/maxresdefault.jpg" alt="AI Avatar Voxel Avatar Mode v26 Demo" width="440" height="248"></a>
 
@@ -1756,11 +1792,17 @@ v19 ↓
 
 ボタンを押さなくても自然に起きることです。
 
-**冬** — 庭が表示されている間、通常の天気20分と冬10分を繰り返します。冬はときどき雪が降り、地面・木・キノコ・花びらが元の色を残しながら徐々に雪化粧します。ハチとちょうちょは花の上（花がなければ地面）で休み、冬が終わると再び飛びます。季節の進行状況は保存されます。*(v26)*
+**冬** — 庭が表示されている間、通常の天気20分と冬10分を繰り返します。冬はときどき雪が降り、地面・木・キノコ・花びらが元の色を残しながら徐々に雪化粧します。季節の進行状況は保存されます。*(v26)*
+
+- **昼と夜** — 昼は5〜8分、夜は1〜2分続き、夕暮れと夜明けはそれぞれ10秒かけて移り変わります。昼夜の進行状況は保存されます。*(v32)*
+- **夜空** — 満月や三日月、星、時折見られる流星群が夜空を彩ります。冬の晴れた夜にはオーロラが現れることがあり、暗くなるとキノコが光ります。*(v32)*
+- **眠る動物たち** — 夜になるとネコ、イヌ、ハムスター、トリが休み、眠っている動物の上に「Zzz」が浮かぶことがあります。ハチとちょうちょは夜や降雪中に花や地面で休み、明るくなって雪もやむと再び飛びます。*(v32)*
 
 **雲と空** — 庭の上を漂う雲と、空のグラデーションを追加。*(v23)*
 
-**天気** — ときどき雨が降ります（およそ3〜6分ごとに30〜60秒間）：空が暗くなり、ちょうちょとトリは雨がやむまで隠れ、雨上がりに虹が出ます *(v20)* *(v22)*
+**天気** — ときどき雨が降ります（およそ3〜6分ごとに30〜60秒間）。空が暗くなり、ちょうちょとトリは雨がやむまで隠れます。昼間は雨上がりに虹が出ます。*(v20)* *(v22)* *(v32)*
+
+- **雷雨** — 雨が降っているとき、稲光に続いて雷鳴が聞こえることがあります。*(v32)*
 
 **吹き出し** — Autoモードの吹き出しと読み上げが手動操作でも表示されます：ブロックの設置・破壊、花の植え付け、生きものの追加、天気の変化 *(v20)*
 
@@ -2024,7 +2066,7 @@ Ankiのデッキを選び、VS CodeまたはChromeのFlashcardsタブで復習�
 次の動作は自動で行われます。
 
 - **アバターの反応** — 意味を表示すると、笑顔・ハート・テーマに合った小物が現れます。評価ボタンでは反応しません。*(v31)*
-- **Studyルーム** — Candy、Space、Rainbow、Steampunk、Cyberpunk、Underwaterの6部屋が反応中に表示されます。同じ部屋は連続しません。*(v31)*
+- **Studyルーム** — 学習中は Background Effect の設定に関係なく、全12種類の部屋がランダムに表示されます。各部屋にはテーマに合った小物が3つ浮かびます。同じ部屋は連続しません。*(v31)*
 - **Animation設定** — アバターパネルの設定に従います。Offでも部屋・小物・ハート・笑顔は表示されます。通常のアバターモードでパネルを開いておきます。*(v31)*
 - **ローカル保存** — デッキと進み具合は各拡張機能内に保存されます。VS CodeとChromeは同期しません。APIキーは不要です。*(v31)*
 
@@ -2119,7 +2161,7 @@ Click for the YouTube demo ↓
 ## スペシャルサンクス
 
 - [@AnnaVi11arrea1](https://github.com/AnnaVi11arrea1) - Catbotのクリエーターでv17のコラボレーター
-- [@RutenVeil](https://x.com/RutenVeil) — v15の背景エフェクトを制作し、継続的にサポート。
+- [@RutenVeil](https://x.com/RutenVeil) — v15の Default 背景エフェクトを制作し、継続的にサポート。
 - [@Gramli](https://github.com/Gramli) — v2のアップデートに貢献し、継続的にサポート。
 - [@aryanc193](https://github.com/aryanc193) — AI Avatarの原点となるアバターコラボレーションプロジェクトを制作し、継続的にサポート。
 - **Maximum Blue** — v6でアバターを制作し、継続的にサポート。
@@ -2132,14 +2174,15 @@ Click for the YouTube demo ↓
 
 ## ロードマップ
 
-**v31** ✅
-- 🗂️ [Flashcards](#flashcards-v31-jp) — 単語と意味を、復習スケジュールとアバターの応援で覚えられます。Ankiに接続して、Ankiのデッキも復習できます。
+**v32** ✅
+- 🌙 [Voxel Avatar — 昼と夜](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32-jp) — 朝日から星空へと庭の景色が移り変わり、夜になると動物たちが眠ります。
+- 🎆 [Background Effects](#背景エフェクト-v15-v32) — 新しい部屋が加わり、部屋の登場演出や浮かぶ小物の動きがランダムに変わります。
 
-**v32** — 近日公開！
+**v33** — 近日公開！
 - 🎉 さらに楽しいアップデート
 
 <details>
-<summary>左の三角をクリックして過去の全バージョン履歴を見る（v1〜v30）</summary>
+<summary>左の三角をクリックして過去の全バージョン履歴を見る（v1〜v31）</summary>
 
 **v1** ✅
 - VS CodeサイドバーにVRMキャラクター表示
@@ -2222,7 +2265,7 @@ Click for the YouTube demo ↓
 - 🐛 バグ修正：ローラーコースターCSSとChromeジャイアントモードの表示
 
 **v15** ✅
-- 🎆 [背景エフェクト](#背景エフェクト-v15) — ロード時のSFエフェクト＋5種類のリアクション背景（Galaxy・Magic・Cyber・Comic・Idol Stage）がリアクション時にランダム表示
+- 🎆 [背景エフェクト](#背景エフェクト-v15-v32) — ロード時のSFエフェクト＋5種類のリアクション背景（Galaxy・Magic・Cyber・Comic・Idol Stage）がリアクション時にランダム表示
 - 💥 ローラーコースター Rainbowモード — 大きな星がアバターに当たると、カラフルなパーティクルが爆発するように弾け飛ぶ
 - 🦁 ジャイアントモード状態同期 — ジャイアントモードを開くとエフェクト・吹き出し・TTSモード・言語の状態がパネルから引き継がれるように修正
 - 🐛 バグ修正：アニメーションエディタで画像選択中にポーズがリセットされる問題を修正；アニメーションエディタで意図しないアイドル・クリックアニメーションが発火する問題を修正
@@ -2254,7 +2297,7 @@ Click for the YouTube demo ↓
 - 🐛 バグ修正：英語表記のまま維持しているセクション名（Speech:Local、Catbot）でEN側とアンカーが衝突し、JPリンクが壊れていた問題を修正
 
 **v19** ✅
-- 🧊 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-jp) — アバターが歩き、地形を整地し、花を植えるMinecraft風ミニゲーム
+- 🧊 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32-jp) — アバターが歩き、地形を整地し、花を植えるMinecraft風ミニゲーム
 - 🔔 [Notification Avatar](#notification-avatar-v19-jp) — AI Avatarのスピンオフ新アプリ：Claude CodeまたはCodexがあなたの入力を必要としたとき、またはタスクを完了したときに、VRMアバターが登場 (https://github.com/webdeveloperhyper/notification-avatar)
 - 🐛 バグ修正：KaleidoscopeとAI Officeを相互排他に修正
 - 🐛 バグ修正：言語がJPのままKokoro Serverを有効にするとVOICEVOXに黙って戻ってしまう問題を修正
@@ -2262,24 +2305,24 @@ Click for the YouTube demo ↓
 - 🎛️ バグ修正：モード排他制御を1つの共有テーブルに統合
 
 **v20** ✅
-- 🌻 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-jp) アップデート — ヒマワリとチューリップの花、花を訪れて止まるちょうちょ、虹が出る雨、手動操作時の吹き出し
+- 🌻 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32-jp) アップデート — ヒマワリとチューリップの花、花を訪れて止まるちょうちょ、虹が出る雨、手動操作時の吹き出し
 
 **v21** ✅
-- 🛤️ [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-jp) アップデート — 庭にレールを敷いて乗れるように、庭を歩き回るネコ、コインが育って落ちるコインツリーを追加
+- 🛤️ [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32-jp) アップデート — 庭にレールを敷いて乗れるように、庭を歩き回るネコ、コインが育って落ちるコインツリーを追加
 - 🎛️ Voxel Avatarのコントロールが専用タブで開くように
 - 🐛 バグ修正：パネルが狭いとき、行に収まらないツールバーのボタンが端で消えず、次の行に折り返すように修正
 
 **v22** ✅
-- 🐝 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-jp) アップデート — ちょうちょとネコに加えて、飛んで降りて庭を歩き回るハチ・イヌ・トリを追加
-- 🍃 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-jp) アップデート — 花とCoin Treeが風に揺れ、ネコは伸びをし、イヌは匂いを嗅いでしっぽを振り、ハチは花に長く留まるように
-- 🌼 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-jp) アップデート — 花のかたまり、設置プレビュー、20手戻れるUndo、変更したブロックが金色に光る演出、賢くなったAuto作業
+- 🐝 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32-jp) アップデート — ちょうちょとネコに加えて、飛んで降りて庭を歩き回るハチ・イヌ・トリを追加
+- 🍃 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32-jp) アップデート — 花とCoin Treeが風に揺れ、ネコは伸びをし、イヌは匂いを嗅いでしっぽを振り、ハチは花に長く留まるように
+- 🌼 [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32-jp) アップデート — 花のかたまり、設置プレビュー、20手戻れるUndo、変更したブロックが金色に光る演出、賢くなったAuto作業
 - 🤖 [Codex Support](#codex-support-v22-jp) *（VS Code限定）* — Claude Codeに加えて、Codex CLIとCodex VS Code拡張機能の作業にもアバターが反応
 - 🛠️ モデリングツールキット — 庭のボクセルモデルを設計・計測・調整するために自作した、画像→モデル生成ハーネスとModel Inspector *（開発用ツール・拡張機能には同梱されません）*
 
 **v23** ✅
 - ❤️ [Jev Reactions](#jev-reactions-v23-jp) *（VS Code限定）* — 感情に合わせて3Dのハート・割れたハート・星・炎・涙でアバターが反応
 - 📊 [Dev Log](#dev-log-v23-jp) *（VS Code限定）* — ClaudeとCodexへのリクエストをカテゴリ別に記録し、日別・週別・全期間の履歴を表示
-- ☁️ [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-jp) アップデート — ハムスター・キノコ・漂う雲・空のグラデーションを追加
+- ☁️ [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32-jp) アップデート — ハムスター・キノコ・漂う雲・空のグラデーションを追加
 
 **v24** ✅
 - 🧠 [Muscle Brain](#muscle-brain-v24-v25-jp) — 脳を刺激する究極のワーキングメモリトレーニングゲーム
@@ -2289,7 +2332,7 @@ Click for the YouTube demo ↓
 - 🎱 [Avatar Run](#avatar-run-v25-v29-jp) — 透明な3D球体を傾けて回し、中の曲がりくねったコースでビー玉を転がすゲーム
 
 **v26** ✅
-- ❄️ [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-jp) アップデート — 雪が降り、庭が雪化粧する冬を追加
+- ❄️ [Voxel Avatar](#voxel-avatar-v19-v20-v21-v22-v23-v26-v32-jp) アップデート — 雪が降り、庭が雪化粧する冬を追加
 
 **v27** ✅
 - 🛡️ [AI Avatar Security](#ai-avatar-security-v27-v28-jp) — 依存関係・シークレットの検査、AIレビュー・修正プロンプト、検査結果に応じたアバターリアクション。
@@ -2305,6 +2348,9 @@ Click for the YouTube demo ↓
 
 **v30** ✅
 - ✨ VS CodeとChromeのメインアバターをイメチェン！
+
+**v31** ✅
+- 🗂️ [Flashcards](#flashcards-v31-jp) — 単語と意味を、復習スケジュールとアバターの応援で覚えられます。Ankiに接続して、Ankiのデッキも復習できます。
 
 </details>
 
